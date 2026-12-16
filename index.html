@@ -1362,6 +1362,33 @@
     document.querySelectorAll('.work').forEach(w=>w.classList.add('is-lit'));
   }
 })();
+  /* スタンプ画像の白背景を自動で完全透明化 */
+  (function makeStampTransparent(){
+    const imgs = document.querySelectorAll('#warifu-seal img');
+    if(!imgs.length) return;
+    const loader = new Image();
+    loader.crossOrigin = 'anonymous';
+    loader.onload = function(){
+      const cv = document.createElement('canvas');
+      cv.width = loader.width;
+      cv.height = loader.height;
+      const cx = cv.getContext('2d');
+      cx.drawImage(loader, 0, 0);
+      const id = cx.getImageData(0, 0, cv.width, cv.height);
+      const d = id.data;
+      for(let i = 0; i < d.length; i += 4){
+        // 赤み（R）に対して緑・青（G,B）が高い明るいピクセル（白・薄ピンク）を透明化
+        const whiteness = (d[i+1] + d[i+2]) / 2;
+        if(whiteness > 210){
+          d[i+3] = 0;
+        }
+      }
+      cx.putImageData(id, 0, 0);
+      const cleanUrl = cv.toDataURL('image/png');
+      imgs.forEach(img => { img.src = cleanUrl; });
+    };
+    loader.src = imgs[0].src;
+  })();
 </script>
 </body>
 </html>
