@@ -307,35 +307,30 @@
   .t-stub .admit small{display:block;margin-top:4px;font-size:10px;letter-spacing:.32em;color:#5a4a2a}
   .t-stub .barcode{width:88%;height:30px;background:repeating-linear-gradient(90deg,var(--charcoal) 0 2px,transparent 2px 4px,var(--charcoal) 4px 5px,transparent 5px 8px,var(--charcoal) 8px 11px,transparent 11px 12px);opacity:.78}
 
-  /* 割符（わりふ）椿スタンプ：.ticket の直下に置き、ミシン目中央へ正確に配置 */
-  .warifu-seal{
+  /* .t-main と .t-stub に overflow: hidden を追加して境界線で綺麗にクリップする */
+  .t-main{ overflow:hidden; }
+  .t-stub{ overflow:hidden; }
+
+  /* 割符スタンプ（本券・半券それぞれの境界線にピタッと固定） */
+  .warifu-piece{
     position:absolute;
-    left:calc(100% - var(--stub) - 46px);
-    top:50%;
     width:92px;
     height:92px;
-    margin-top:-46px;
-    z-index:10;
+    z-index:5;
     pointer-events:none;
     opacity:0;
     transform:scale(2.2) rotate(-18deg);
     will-change:transform,opacity;
   }
-  .warifu-half{
-    position:absolute;
-    inset:0;
-    will-change:transform;
-  }
-  .warifu-half img{
+  .warifu-piece img{
     width:100%;
     height:100%;
     object-fit:contain;
-    /* 白背景を透過し、チケットの紙質に朱肉インクを馴染ませる */
     mix-blend-mode:multiply;
   }
-  /* PC版：縦のミシン目に沿って左右に割れる */
-  .warifu-left{ clip-path:inset(0 50% 0 0); }
-  .warifu-right{ clip-path:inset(0 0 0 50%); }
+  /* PC版：縦のミシン目（t-mainの右端・t-stubの左端）の中央に配置 */
+  .warifu-on-main{ right:-46px; top:50%; margin-top:-46px; }
+  .warifu-on-stub{ left:-46px;  top:50%; margin-top:-46px; }
 
   @media (max-width:680px){
     .t-head span:last-child{display:none}
@@ -364,9 +359,9 @@
       margin-top:0;
       margin-left:-46px;
     }
-    /* スマホ版：横のミシン目に沿って上下に割れる */
-    .warifu-left{ clip-path:inset(0 0 50% 0); }
-    .warifu-right{ clip-path:inset(50% 0 0 0); }
+    /* スマホ版：横のミシン目（t-mainの下端・t-stubの上端）の中央に配置 */
+    .warifu-on-main{ right:auto; left:50%; top:auto; bottom:-46px; margin-top:0; margin-left:-46px; }
+    .warifu-on-stub{ left:50%; top:-46px; margin-top:0; margin-left:-46px; }
   }
 
   footer{padding:0 20px 60px;text-align:center;font-family:var(--serif-en);font-size:12px;letter-spacing:.36em;text-transform:uppercase;color:rgba(236,227,208,.5)}
@@ -653,17 +648,13 @@
     <h2 class="sec-title" id="rsvp-title" data-reveal>R.S.V.P.<small>ご出欠のお知らせ</small></h2>
     <div class="ticket-wrap">
       <article class="ticket" aria-label="鑑賞チケット">
-        <!-- 割符（わりふ）椿スタンプ：本券と半券の境界（ミシン目）の真上に配置 -->
-        <div class="warifu-seal" id="warifu-seal" aria-hidden="true">
-          <div class="warifu-half warifu-left">
-            <img src="./img/image_stamp.png" alt="">
-          </div>
-          <div class="warifu-half warifu-right">
-            <img src="./img/image_stamp.png" alt="">
-          </div>
-        </div>
-
+        <!-- 本券側 -->
         <div class="t-main">
+          <!-- 本券側に残る左半分（スマホ版は上半分）のスタンプ -->
+          <div class="warifu-piece warifu-on-main" aria-hidden="true">
+            <img src="./img/images_stamp.png" alt="">
+          </div>
+
           <div class="t-head"><span>Admission Ticket</span><span>Hotel Chinzanso Tokyo</span></div>
           <p class="t-title">Taro &amp; Hanako</p>
           <p class="t-sub">結婚式 ・ 披露宴 ご招待券</p>
@@ -680,12 +671,16 @@
           <span class="t-rip" aria-hidden="true"></span>
         </div>
 
+        <!-- 半券側（ちぎれる方） -->
         <div class="t-stub" aria-hidden="true">
-          <!-- （半券の中身はそのまま） -->
+          <!-- 半券にくっついて一緒に離れる右半分（スマホ版は下半分）のスタンプ -->
+          <div class="warifu-piece warifu-on-stub">
+            <img src="./img/images_stamp.png" alt="">
+          </div>
+
           <span class="t-rip"></span>
           <span class="no">No. 0515</span>
 
-          <!-- ご共有いただいた「HOTEL 椿山荘 CHINZANSO TOKYO」朱肉スタンプ風ロゴ -->
           <div class="chinzanso-stamp">
             <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
               <circle cx="100" cy="100" r="93" fill="none" stroke="#9e2829" stroke-width="4.5"/>
@@ -1309,13 +1304,10 @@
     gsap.fromTo('.ticket-wrap',{opacity:0,y:60,rotate:-3},{opacity:1,y:0,rotate:0,duration:1.4,ease:'expo.out',
       scrollTrigger:{trigger:'.ticket-wrap',start:'top 85%',once:true,onEnter:()=>window.fireworks(3)}});
 
-    // ボタン押下時の連続演出（割符スタンプ押印 → チケット千切れ → フォーム遷移）
     const ticket = document.querySelector('.ticket');
     const stub = ticket.querySelector('.t-stub');
     const btn = document.getElementById('rsvp-btn');
-    const warifu = document.getElementById('warifu-seal');
-    const warifuLeft = warifu.querySelector('.warifu-left');
-    const warifuRight = warifu.querySelector('.warifu-right');
+    const warifuPieces = document.querySelectorAll('.warifu-piece');
     const stacked = window.matchMedia('(max-width:680px)');
     let isSubmitting = false;
 
@@ -1328,34 +1320,26 @@
       const isMobile = stacked.matches;
       window.fireworks(3);
 
-      // 半券と割符の片割れが完全に一体となって動くよう回転軸を合わせる
-      const stubOrigin = isMobile ? '50% 0%' : '0% 0%';
-      const stampOrigin = isMobile ? '50% 50%' : '50% 0%';
-      gsap.set(stub, { transformOrigin: stubOrigin });
-      gsap.set(warifuRight, { transformOrigin: stampOrigin });
-
-      const tearTween = isMobile
-        ? { x: 8, y: 54, rotate: 6, duration: 0.85, ease: 'expo.out' }
-        : { x: 34, y: 24, rotate: 8, duration: 0.85, ease: 'expo.out' };
-
       const tl = gsap.timeline({
         onComplete: () => {
           window.location.href = targetUrl;
         }
       });
 
-      // Step 1: 本券と半券の境界（ミシン目中央）に椿スタンプが押される
-      tl.fromTo(warifu,
+      // Step 1: ミシン目中央に椿スタンプが「ギュッ」と押される
+      tl.fromTo(warifuPieces,
         { opacity: 0, scale: 2.2, rotate: -18 },
         { opacity: 1, scale: 1.0, rotate: 0, duration: 0.42, ease: 'power3.out' }
       )
       .to('.ticket', { scale: 0.985, duration: 0.08, yoyo: true, repeat: 1 }, '-=0.05')
       .to({}, { duration: 0.22 })
-      // Step 2: ミシン目がちぎれ、半券と割符の片割れが同じ方向へ一緒に切り離される
+      // Step 2: ミシン目がちぎれ、半券（＋スタンプの片割れ）が一体となって切り離される
       .add(() => ticket.classList.add('is-torn'))
-      .to(warifuRight, tearTween, 'tear')
-      .to(stub, tearTween, 'tear')
-      // Step 3: 切り離された状態を見せる短い余韻のあとフォームへ遷移
+      .to(stub, isMobile
+        ? { x: 8, y: 54, rotate: 6, duration: 0.85, ease: 'expo.out' }
+        : { x: 34, y: 24, rotate: 8, duration: 0.85, ease: 'expo.out' }
+      )
+      // Step 3: 切り離された状態を見せる余韻のあとフォームへ遷移
       .to({}, { duration: 0.45 });
     });
   } else {
@@ -1364,7 +1348,7 @@
 })();
   /* スタンプ画像の白背景を自動で完全透明化 */
   (function makeStampTransparent(){
-    const imgs = document.querySelectorAll('#warifu-seal img');
+    const imgs = document.querySelectorAll('.warifu-piece img');
     if(!imgs.length) return;
     const loader = new Image();
     loader.crossOrigin = 'anonymous';
@@ -1377,7 +1361,6 @@
       const id = cx.getImageData(0, 0, cv.width, cv.height);
       const d = id.data;
       for(let i = 0; i < d.length; i += 4){
-        // 赤み（R）に対して緑・青（G,B）が高い明るいピクセル（白・薄ピンク）を透明化
         const whiteness = (d[i+1] + d[i+2]) / 2;
         if(whiteness > 210){
           d[i+3] = 0;
