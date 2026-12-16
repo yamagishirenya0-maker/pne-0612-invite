@@ -1,0 +1,1351 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Taro &amp; Hanako — Private Night Exhibition | 2027.05.15</title>
+<meta name="description" content="Taro &amp; Hanako 結婚式のご案内 — 夜の美術館の特別展 Private Night Exhibition。2027年5月15日 ホテル椿山荘東京。">
+<meta name="theme-color" content="#07090f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+  :root{
+    --night:#0a1226;
+    --charcoal:#111216;
+    --brass:#b8995a;
+    --ivory:#ece3d0;
+    --wine:#5b1a2c;
+    --shuniku:#9e2829;
+    --brass-hi:#e6cf98;
+    --brass-lo:#6e5a32;
+    --serif-en:'Cormorant Garamond', 'Times New Roman', serif;
+    --serif-jp:'Shippori Mincho', 'Hiragino Mincho ProN', serif;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{background:#07090f;color:var(--ivory);-webkit-text-size-adjust:100%;overflow-x:clip;scroll-behavior:smooth}
+  main,footer{overflow-x:clip}
+  .nb{display:inline-block}
+  body{margin:0;font-family:var(--serif-jp);font-size:16px;line-height:1.6;background:transparent;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+  /* ---------- background layers ---------- */
+  #ink{position:fixed;inset:0;width:100%;height:100%;z-index:-4;opacity:.95;pointer-events:none}
+  #sky{position:fixed;inset:0;width:100%;height:100%;z-index:-3;pointer-events:none}
+  .vignette{position:fixed;inset:0;z-index:-2;pointer-events:none;
+    background:
+      radial-gradient(ellipse 85% 75% at 50% 40%, transparent 40%, rgba(5,7,12,.65) 100%),
+      linear-gradient(180deg, rgba(10,18,38,.12), rgba(17,18,22,.4));}
+
+  /* ---------- top bar ---------- */
+  .topbar{position:fixed;top:0;left:0;right:0;z-index:40;display:flex;align-items:center;justify-content:space-between;padding:18px clamp(18px,4vw,48px);
+    font-family:var(--serif-en);letter-spacing:.28em;font-size:12px;text-transform:uppercase;color:rgba(236,227,208,.78);
+    background:linear-gradient(180deg, rgba(7,9,15,.8), transparent)}
+  .topbar a{text-decoration:none;border-bottom:1px solid rgba(184,153,90,.5);padding-bottom:2px;transition:color .4s, border-color .4s}
+  .topbar a:hover,.topbar a:focus-visible{color:var(--brass-hi);border-color:var(--brass-hi)}
+  .topbar .mark{display:flex;align-items:center;gap:10px}
+  .topbar .mark i{display:block;width:22px;height:1px;background:var(--brass)}
+
+  /* ---------- shared ---------- */
+  section{position:relative;padding:clamp(88px,15vh,168px) clamp(20px,5vw,64px)}
+  .room{margin:0 0 14px;text-align:center;font-family:var(--serif-en);font-size:13px;letter-spacing:.38em;text-transform:uppercase;color:var(--brass)}
+  .sec-title{margin:0 0 clamp(40px,7vh,68px);text-align:center;font-family:var(--serif-en);font-weight:300;font-style:italic;font-size:clamp(2.5rem,7vw,4.2rem);line-height:1.1;letter-spacing:.02em;text-wrap:balance}
+  .sec-title small{display:block;margin-top:12px;font-family:var(--serif-jp);font-style:normal;font-size:13px;letter-spacing:.4em;color:rgba(236,227,208,.6)}
+  .rule{display:flex;align-items:center;justify-content:center;gap:14px;margin:0 auto 18px;color:var(--brass)}
+  .rule::before,.rule::after{content:"";width:56px;height:1px;background:currentColor;opacity:.6}
+  .rule span{width:5px;height:5px;transform:rotate(45deg);border:1px solid currentColor}
+
+  /* brass frame */
+  .frame{position:relative;padding:7px;
+    background:linear-gradient(135deg,var(--brass-lo) 0%,var(--brass-hi) 20%,#8a7140 42%,var(--brass-hi) 60%,var(--brass-lo) 82%,#c7aa6c 100%);
+    box-shadow:0 30px 70px -15px rgba(0,0,0,.85),0 0 0 1px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,240,205,.35)}
+  .frame::after{content:"";position:absolute;inset:3px;border:1px solid rgba(40,30,12,.55);pointer-events:none}
+  .mat{background:#0c0e13;padding:clamp(14px,2.6vw,26px);box-shadow:inset 0 0 0 1px rgba(184,153,90,.28),inset 0 10px 24px rgba(0,0,0,.75)}
+  .art{position:relative;overflow:hidden;background:#05060a;box-shadow:0 0 0 1px rgba(0,0,0,.8)}
+  .art img{width:100%;height:100%;object-fit:cover}
+
+  .plate{display:inline-flex;flex-direction:column;gap:2px;padding:12px 18px 11px;min-width:200px;
+    background:linear-gradient(160deg,#d8c08a,#a88a4f 45%,#cdb47c 70%,#9a7e48);color:#1d1a12;
+    box-shadow:0 10px 24px -8px rgba(0,0,0,.8),inset 0 0 0 1px rgba(255,245,215,.4),inset 0 -1px 0 rgba(60,45,20,.5)}
+  .plate .fig{font-family:var(--serif-en);font-size:11px;letter-spacing:.32em;text-transform:uppercase;opacity:.8}
+  .plate .ttl{font-family:var(--serif-jp);font-weight:600;font-size:15px;letter-spacing:.08em}
+  .plate .meta{font-family:var(--serif-en);font-style:italic;font-size:14px;line-height:1.4}
+
+  /* ---------- HERO ---------- */
+  .hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(18px,3vh,30px);padding-top:90px;padding-bottom:110px;overflow:hidden}
+  .hero-kicker{margin:0;text-align:center;font-family:var(--serif-en);font-size:12px;letter-spacing:.5em;text-transform:uppercase;color:var(--brass);z-index:2}
+  .hero-kicker span{display:block;margin-top:8px;font-family:var(--serif-jp);font-size:12px;letter-spacing:.42em;color:rgba(236,227,208,.65);text-transform:none}
+  .spot-wrap{position:absolute;inset:0;pointer-events:none;z-index:0}
+  .spot{position:absolute;left:50%;top:-4%;width:min(1100px,190vw);height:112%;transform:translateX(-50%);
+    background:
+      conic-gradient(from 162deg at 50% 0%, transparent 0deg, rgba(255,232,186,.05) 6deg, rgba(255,232,186,.15) 18deg, rgba(255,232,186,.05) 30deg, transparent 36deg),
+      radial-gradient(ellipse 30% 60% at 50% 0%, rgba(255,236,196,.16), transparent 70%);
+    -webkit-mask:linear-gradient(180deg,#000 40%,transparent 96%);mask:linear-gradient(180deg,#000 40%,transparent 96%)}
+  .spot::before{content:"";position:absolute;left:50%;top:0;width:90px;height:16px;transform:translate(-50%,-30%);border-radius:50%;background:radial-gradient(ellipse,rgba(255,244,214,.95),rgba(255,226,170,.25) 55%,transparent 72%)}
+  .floor-light{position:absolute;left:50%;bottom:6%;width:min(720px,120vw);height:120px;transform:translateX(-50%);border-radius:50%;background:radial-gradient(ellipse, rgba(255,226,170,.12), transparent 70%);pointer-events:none}
+  .hero-frame-wrap{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:22px;will-change:transform}
+  .hero-frame{width:min(74vw,430px)}
+  .hero-art{aspect-ratio:4/5}
+  .hero-art img{transform-origin:50% 45%;will-change:transform,opacity}
+  .hero-art::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 50% 48%, rgba(7,9,15,.05), rgba(7,9,15,.55));pointer-events:none}
+  .hero-title{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:16px}
+  .hero-names{margin:0;font-family:var(--serif-en);font-weight:300;font-style:italic;font-size:clamp(2.5rem,9vw,4.1rem);line-height:1.05;color:#f6eedc;text-shadow:0 2px 24px rgba(0,0,0,.75)}
+  .hero-names .amp{display:block;font-size:.55em;color:var(--brass-hi);margin:.08em 0}
+  .ch{display:inline-block;will-change:transform,opacity}
+  .hero-date{margin:18px 0 0;font-family:var(--serif-en);font-weight:500;font-size:clamp(.95rem,2.6vw,1.15rem);letter-spacing:.42em;padding-left:.42em;color:var(--brass-hi);text-shadow:0 2px 16px rgba(0,0,0,.8)}
+  .hero-date::before,.hero-date::after{content:"";display:inline-block;vertical-align:middle;width:24px;height:1px;background:currentColor;margin:0 14px;opacity:.7}
+  .hero-plate{text-align:center;align-items:center}
+  .scroll-cue{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;font-family:var(--serif-en);font-size:11px;letter-spacing:.4em;text-transform:uppercase;text-decoration:none;color:rgba(236,227,208,.7);z-index:2}
+  .scroll-cue span{width:1px;height:46px;background:linear-gradient(var(--brass),transparent);position:relative;overflow:hidden}
+  .scroll-cue span::after{content:"";position:absolute;left:0;top:-40%;width:1px;height:40%;background:var(--brass-hi);animation:drip 2.4s cubic-bezier(.6,0,.3,1) infinite}
+  @keyframes drip{to{top:100%}}
+
+  /* ---------- COUNTDOWN ---------- */
+  .countdown{max-width:760px;margin:0 auto;padding-top:clamp(56px,10vh,96px);padding-bottom:clamp(40px,8vh,72px)}
+  .cd-panel{border-top:1px solid rgba(184,153,90,.35);border-bottom:1px solid rgba(184,153,90,.35);padding:32px 16px;text-align:center}
+  .cd-kicker{font-family:var(--serif-en);font-size:12px;letter-spacing:.38em;text-transform:uppercase;color:var(--brass);margin:0 0 22px}
+  .cd-grid{display:flex;justify-content:center;align-items:center;gap:clamp(12px,4vw,32px)}
+  .cd-unit{display:flex;flex-direction:column;align-items:center;min-width:56px}
+  .cd-unit span{font-family:var(--serif-en);font-weight:300;font-size:clamp(2.2rem,6vw,3.4rem);line-height:1;color:var(--brass-hi);letter-spacing:.06em}
+  .cd-unit small{margin-top:8px;font-family:var(--serif-en);font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:rgba(236,227,208,.55)}
+  .cd-colon{font-family:var(--serif-en);font-size:1.8rem;color:rgba(184,153,90,.4);padding-bottom:18px}
+
+  /* ---------- MESSAGE ---------- */
+  .message{max-width:920px;margin:0 auto}
+  .msg-stage{position:relative;margin:0 auto;width:fit-content;max-width:100%}
+  .msg-text{margin:0;text-align:center;font-size:clamp(18px,2.8vw,24px);line-height:2.5;letter-spacing:.16em;color:var(--ivory)}
+  .mline{display:block}
+  .mline.gap{height:1.35em}
+  .mch{display:inline-block;will-change:transform,opacity}
+  html.js .mch{opacity:0}
+  html.js .mch.inked{opacity:1}
+  .sparkle-canvas{position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);pointer-events:none;z-index:2}
+  .quill{position:absolute;left:0;top:0;width:104px;height:138px;pointer-events:none;opacity:0;z-index:3;will-change:transform,opacity;filter:drop-shadow(0 10px 16px rgba(0,0,0,.65))}
+  .quill svg{width:100%;height:100%;overflow:visible}
+  .nib-glow{position:absolute;left:0;top:0;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;pointer-events:none;opacity:0;z-index:2;will-change:transform,opacity;
+    background:radial-gradient(circle, rgba(255,236,190,.8), rgba(230,196,120,.28) 35%, transparent 70%)}
+  .msg-sign{margin:56px 0 0;text-align:center;font-family:var(--serif-en);font-style:italic;font-weight:300;font-size:clamp(1.9rem,4.8vw,2.7rem);color:var(--brass-hi)}
+  .msg-sign small{display:block;margin-top:6px;font-family:var(--serif-jp);font-style:normal;font-size:12px;letter-spacing:.42em;color:rgba(236,227,208,.6)}
+  html.js .msg-sign{opacity:0}
+
+  /* ---------- PROFILE ---------- */
+  .profile{max-width:980px;margin:0 auto}
+  .profile-grid{display:grid;grid-template-columns:1fr;gap:clamp(48px,8vw,72px)}
+  @media (min-width:760px){.profile-grid{grid-template-columns:1fr 1fr;gap:clamp(36px,6vw,64px)}}
+  .artist-card{display:flex;flex-direction:column;align-items:center;text-align:center}
+  .artist-portrait{width:min(68vw,270px);margin-bottom:24px}
+  .artist-portrait .art{aspect-ratio:1/1}
+  .artist-role{font-family:var(--serif-en);font-size:12px;letter-spacing:.38em;text-transform:uppercase;color:var(--brass);margin:0 0 6px}
+  .artist-name{font-family:var(--serif-en);font-style:italic;font-weight:300;font-size:2.1rem;line-height:1.15;margin:0;color:var(--ivory)}
+  .artist-name small{display:block;margin-top:6px;font-family:var(--serif-jp);font-style:normal;font-size:13px;letter-spacing:.35em;color:rgba(236,227,208,.65)}
+  .artist-bio{margin:20px 0 0;padding:18px 20px;width:100%;background:rgba(14,17,24,.7);border-top:1px solid rgba(184,153,90,.3);border-bottom:1px solid rgba(184,153,90,.3);font-size:14px;line-height:1.9;letter-spacing:.06em;color:rgba(236,227,208,.85)}
+  .artist-meta{margin:14px 0 0;padding:0;list-style:none;width:100%;font-size:13px;letter-spacing:.08em;color:rgba(236,227,208,.7)}
+  .artist-meta li{padding:5px 0;border-bottom:1px solid rgba(184,153,90,.12)}
+  .artist-meta li span{font-family:var(--serif-en);color:var(--brass);letter-spacing:.2em;margin-right:10px;text-transform:uppercase;font-size:11px}
+
+  /* ---------- GALLERY ---------- */
+  .gallery{max-width:1180px;margin:0 auto}
+  .works{display:grid;grid-template-columns:1fr;gap:clamp(64px,12vh,120px);margin-top:20px}
+  .work{position:relative;margin:0;display:flex;flex-direction:column;align-items:center;gap:22px;will-change:transform}
+  .work::before{content:"";position:absolute;left:50%;top:-120px;width:140%;height:calc(100% + 120px);transform:translateX(-50%);pointer-events:none;z-index:-1;
+    background:conic-gradient(from 166deg at 50% 0%, transparent 0deg, rgba(255,232,186,.08) 14deg, transparent 28deg);opacity:var(--lit,0);transition:opacity 1.6s ease}
+  .work.is-lit{--lit:1}
+  .work .frame{width:100%}
+  .work .art img{position:absolute;left:0;top:-8%;height:116%;will-change:transform}
+  .work:nth-child(1){width:min(100%,520px)}
+  .work:nth-child(2){width:min(84%,400px);justify-self:end}
+  .work:nth-child(3){width:min(88%,440px);justify-self:start}
+  .work:nth-child(4){width:min(100%,560px);justify-self:center}
+  .work:nth-child(1) .art{aspect-ratio:4/5}
+  .work:nth-child(2) .art{aspect-ratio:1/1}
+  .work:nth-child(3) .art{aspect-ratio:3/4}
+  .work:nth-child(4) .art{aspect-ratio:5/4}
+  @media (min-width:860px){
+    .works{grid-template-columns:1fr 1fr;column-gap:clamp(48px,8vw,120px);row-gap:clamp(80px,14vh,160px)}
+    .work:nth-child(1){justify-self:end;width:min(100%,460px)}
+    .work:nth-child(2){justify-self:start;margin-top:26vh;width:min(86%,380px)}
+    .work:nth-child(3){justify-self:end;margin-top:-6vh;width:min(84%,400px)}
+    .work:nth-child(4){justify-self:start;margin-top:18vh;width:min(100%,500px)}
+  }
+
+  /* ---------- INFORMATION ---------- */
+  .info{max-width:820px;margin:0 auto}
+  .info-board{border-top:1px solid rgba(184,153,90,.45);border-bottom:1px solid rgba(184,153,90,.45);padding:clamp(32px,5vw,48px) 0}
+  .info-row{display:grid;grid-template-columns:1fr;gap:6px 32px;padding:20px 0;border-bottom:1px solid rgba(184,153,90,.16)}
+  .info-row:last-child{border-bottom:0}
+  .info-row dt{font-family:var(--serif-en);font-size:12px;letter-spacing:.38em;text-transform:uppercase;color:var(--brass)}
+  .info-row dd{margin:0;font-size:16px;letter-spacing:.08em;line-height:1.8}
+  .info-row dd .en{font-family:var(--serif-en);font-size:1.5rem;font-weight:300;letter-spacing:.06em}
+  .info-row dd a{color:var(--brass-hi);font-size:14px;letter-spacing:.18em;text-underline-offset:5px;margin-right:18px;display:inline-block;margin-top:6px}
+  @media (min-width:700px){.info-row{grid-template-columns:180px 1fr;align-items:baseline}}
+
+  /* ---------- ACCESS (地図画像クリックで現在地からのルート案内) ---------- */
+  .access{max-width:1080px;margin:0 auto}
+  .access-grid{display:flex;flex-direction:column;gap:clamp(40px,6vw,56px)}
+  .map-work{margin:0;display:flex;flex-direction:column;align-items:center;gap:22px;width:100%}
+  .map-work .frame{width:100%}
+  .map-art-link{display:block;position:relative;aspect-ratio:4/3;overflow:hidden;background:#0d1220;text-decoration:none;cursor:pointer}
+  .map-art-link img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.78) saturate(.85);transition:transform .7s ease, filter .5s ease}
+  .map-art-link:hover img{transform:scale(1.04);filter:brightness(.88) saturate(.95)}
+  .map-pin{position:absolute;left:50%;top:50%;z-index:2;display:flex;flex-direction:column;align-items:center;gap:10px;transform:translate(-50%,-9px)}
+  .map-pin-dot{width:18px;height:18px;border-radius:50%;background:radial-gradient(circle,#fff6dc 0 30%,var(--brass-hi) 31% 60%,transparent 62%);
+    box-shadow:0 0 0 1px rgba(241,222,172,.6),0 0 24px 6px rgba(232,200,130,.45);animation:pinPulse 2.8s ease-in-out infinite}
+  .map-pin-label{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:15px;letter-spacing:.06em;color:#f6ecd2;white-space:nowrap;
+    padding:4px 12px;background:rgba(8,11,22,.82);border:1px solid rgba(201,169,106,.6)}
+  .map-tap-hint{position:absolute;right:12px;bottom:12px;z-index:2;font-family:var(--serif-en);font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--brass-hi);background:rgba(8,11,22,.82);padding:5px 10px;border:1px solid rgba(201,169,106,.45)}
+  @keyframes pinPulse{0%,100%{box-shadow:0 0 0 1px rgba(241,222,172,.6),0 0 18px 4px rgba(232,200,130,.35)}50%{box-shadow:0 0 0 1px rgba(241,222,172,.8),0 0 34px 12px rgba(232,200,130,.55)}}
+  .map-art-link::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 60px rgba(5,8,18,.75);
+    background:radial-gradient(ellipse at 50% 40%, transparent 55%, rgba(5,8,18,.35))}
+  .access-body{display:flex;flex-direction:column;gap:28px}
+  .venue-name{margin:0;font-family:var(--serif-en);font-style:italic;font-weight:300;font-size:clamp(1.9rem,4.4vw,2.6rem);line-height:1.15;color:var(--ivory)}
+  .venue-name small{display:block;margin-top:8px;font-family:var(--serif-jp);font-style:normal;font-size:14px;letter-spacing:.3em;color:var(--brass)}
+  .venue-addr{margin:0;font-style:normal;font-size:15px;line-height:1.9;letter-spacing:.08em;color:rgba(236,227,208,.85)}
+  .routes{margin:0;padding:0;list-style:none;border-top:1px solid rgba(184,153,90,.45)}
+  .routes li{display:flex;flex-direction:column;gap:6px;padding:18px 0;border-bottom:1px solid rgba(184,153,90,.16)}
+  .routes .label{font-family:var(--serif-en);font-size:12px;letter-spacing:.38em;text-transform:uppercase;color:var(--brass)}
+  .routes .label span{margin-left:12px;font-family:var(--serif-jp);letter-spacing:.2em;text-transform:none;color:rgba(236,227,208,.55)}
+  .routes p{margin:0;font-size:14px;line-height:1.85;letter-spacing:.06em;color:var(--ivory)}
+  .map-link{align-self:flex-start;display:inline-flex;align-items:center;gap:12px;padding:12px 0;text-decoration:none;color:var(--brass-hi);
+    font-family:var(--serif-en);font-size:13px;letter-spacing:.32em;text-transform:uppercase;border-bottom:1px solid rgba(230,207,152,.45);transition:gap .4s ease,border-color .4s ease}
+  .map-link:hover,.map-link:focus-visible{gap:18px;border-color:var(--brass-hi)}
+  .map-link svg{width:16px;height:16px}
+  @media (min-width:900px){
+    .access-grid{flex-direction:row;align-items:flex-start}
+    .map-work{flex:1.15}
+    .access-body{flex:1;padding-top:12px}
+  }
+
+  /* ---------- VISITOR GUIDE / Q&A ---------- */
+  .guide{max-width:820px;margin:0 auto}
+  .qa-list{border-top:1px solid rgba(184,153,90,.45)}
+  .qa-item{border-bottom:1px solid rgba(184,153,90,.2)}
+  .qa-item summary{list-style:none;cursor:pointer;padding:22px 36px 22px 4px;position:relative;font-size:15px;letter-spacing:.08em;color:var(--ivory);transition:color .3s}
+  .qa-item summary::-webkit-details-marker{display:none}
+  .qa-item summary:hover{color:var(--brass-hi)}
+  .qa-item summary::before{content:"Q.";font-family:var(--serif-en);font-style:italic;color:var(--brass);margin-right:12px;font-size:1.2rem}
+  .qa-item summary::after{content:"+";position:absolute;right:8px;top:50%;transform:translateY(-50%);font-family:var(--serif-en);font-size:1.5rem;color:var(--brass);transition:transform .3s ease}
+  .qa-item[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+  .qa-ans{padding:0 12px 24px 32px;font-size:14px;line-height:1.95;letter-spacing:.06em;color:rgba(236,227,208,.78)}
+
+  /* ---------- RSVP TICKET (割符スタンプ押印 → 切り離し → フォーム遷移) ---------- */
+  .rsvp{max-width:1000px;margin:0 auto;padding-bottom:clamp(140px,22vh,240px)}
+  .ticket-wrap{position:relative;filter:drop-shadow(0 24px 32px rgba(0,0,0,.65));max-width:880px;margin:0 auto}
+  .ticket{--stub:236px;--notch:15px;position:relative;display:grid;grid-template-columns:1fr var(--stub);color:var(--charcoal)}
+  .t-main,.t-stub{--n1:transparent var(--notch);--n2:#000 calc(var(--notch) + .5px)}
+
+  /* 本券側（半券が重ならないよう z-index: 2） */
+  .t-main{position:relative;z-index:2;padding:clamp(26px,4vw,42px);
+    background:
+      radial-gradient(ellipse at 20% 0%, rgba(255,255,255,.35), transparent 60%),
+      linear-gradient(115deg,#efe6d2,#e6dbc2 70%,#e2d6bb);
+    -webkit-mask:radial-gradient(circle at 100% 0,var(--n1),var(--n2)) top/100% 51% no-repeat,radial-gradient(circle at 100% 100%,var(--n1),var(--n2)) bottom/100% 51% no-repeat;
+    mask:radial-gradient(circle at 100% 0,var(--n1),var(--n2)) top/100% 51% no-repeat,radial-gradient(circle at 100% 100%,var(--n1),var(--n2)) bottom/100% 51% no-repeat}
+
+  /* 切り離し後のギザギザ断面 */
+  .t-rip{position:absolute;top:0;bottom:0;width:7px;pointer-events:none;opacity:0;transition:opacity .3s ease;background-repeat:repeat-y;background-size:7px 22px}
+  .t-main .t-rip{right:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 7 22'%3E%3Cpath d='M7 0 L2.5 2 L5 5 L1 8.5 L4.5 11 L0.5 14 L4 17 L1.5 19.5 L7 22 Z' fill='%23a08a5c' fill-opacity='.35'/%3E%3Cpath d='M7 0 L4.5 3 L6 6 L3.5 9 L6 12 L3 15 L5.5 18 L4 20 L7 22 Z' fill='%23fbf5e6'/%3E%3C/svg%3E")}
+  .t-stub .t-rip{left:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 7 22'%3E%3Cpath d='M0 0 L4 2.5 L1.5 5.5 L6 8 L2.5 11.5 L6.5 14 L3 17 L5.5 19.5 L0 22 Z' fill='%23a08a5c' fill-opacity='.35'/%3E%3Cpath d='M0 0 L2.5 3 L1 6 L3.5 9 L1 12 L4 15 L1.5 18 L3 20 L0 22 Z' fill='%23fbf5e6'/%3E%3C/svg%3E")}
+  .ticket.is-torn .t-rip{opacity:1}
+  .ticket.is-torn .t-stub::before{opacity:0}
+
+  .t-main::before{content:"";position:absolute;inset:12px;border:1px solid rgba(110,90,50,.55);pointer-events:none}
+  .t-main::after{content:"";position:absolute;inset:16px;border:1px solid rgba(110,90,50,.25);pointer-events:none}
+  .t-head{display:flex;justify-content:space-between;align-items:center;gap:12px;font-family:var(--serif-en);font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:#5a4a2a}
+  .t-title{margin:22px 0 4px;font-family:var(--serif-en);font-style:italic;font-weight:400;font-size:clamp(2.2rem,6vw,3.4rem);line-height:1;color:var(--charcoal)}
+  .t-sub{margin:0;font-size:14px;letter-spacing:.3em;color:var(--wine)}
+  .t-details{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:8px clamp(18px,4vw,40px);margin:26px 0 0;padding:18px 0 0;border-top:1px solid rgba(110,90,50,.35)}
+  .t-details div{display:flex;flex-direction:column}
+  .t-details dt{font-family:var(--serif-en);font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:#6a5a38}
+  .t-details dd{margin:0;font-family:var(--serif-en);font-size:1.35rem;font-weight:500;letter-spacing:.06em}
+  .t-note{margin:22px 0 0;font-size:13px;line-height:1.8;letter-spacing:.06em;color:#3a352a}
+  .t-note strong{color:var(--wine);font-weight:600}
+  .t-btn{position:relative;display:inline-flex;align-items:center;gap:14px;margin-top:24px;padding:15px 30px;text-decoration:none;cursor:pointer;
+    background:var(--charcoal);color:var(--ivory);font-family:var(--serif-jp);font-size:14px;letter-spacing:.22em;border:1px solid var(--brass);
+    box-shadow:inset 0 0 0 3px var(--charcoal),inset 0 0 0 4px rgba(184,153,90,.55);overflow:hidden;isolation:isolate;transition:color .5s ease}
+  .t-btn::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(120deg,#a88a4f,var(--brass-hi),#a88a4f);transform:scaleX(0);transform-origin:left;transition:transform .6s cubic-bezier(.7,0,.2,1)}
+  .t-btn:hover,.t-btn:focus-visible{color:var(--charcoal)}
+  .t-btn:hover::before,.t-btn:focus-visible::before{transform:scaleX(1)}
+  .t-btn .en{font-family:var(--serif-en);font-style:italic;letter-spacing:.12em;font-size:16px}
+  .t-btn svg{width:18px;height:18px;transition:transform .5s ease}
+  .t-btn:hover svg{transform:translateX(4px)}
+
+  /* 半券側（z-index: 1 でボタンに被らない） */
+  .t-stub{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:10px;padding:24px 16px;text-align:center;will-change:transform;transform-origin:0% 0%;
+    background:linear-gradient(180deg,rgba(158,40,41,.05),rgba(158,40,41,.11)),linear-gradient(115deg,#e3d7bc,#ddd0b3);
+    -webkit-mask:radial-gradient(circle at 0 0,var(--n1),var(--n2)) top/100% 51% no-repeat,radial-gradient(circle at 0 100%,var(--n1),var(--n2)) bottom/100% 51% no-repeat;
+    mask:radial-gradient(circle at 0 0,var(--n1),var(--n2)) top/100% 51% no-repeat,radial-gradient(circle at 0 100%,var(--n1),var(--n2)) bottom/100% 51% no-repeat}
+  /* 結合部のミシン目点線 */
+  .t-stub::before{content:"";position:absolute;left:0;top:18px;bottom:18px;border-left:2.5px dashed rgba(68,52,26,.68);pointer-events:none;transition:opacity .25s ease}
+  .t-stub .no{font-family:var(--serif-en);font-size:11px;letter-spacing:.34em;text-transform:uppercase;color:#5a4a2a}
+
+  /* 半券内の「HOTEL 椿山荘 CHINZANSO TOKYO」朱肉スタンプ風ロゴ */
+  .chinzanso-stamp{width:108px;height:108px;color:var(--shuniku);opacity:.88;transform:rotate(-8deg);mix-blend-mode:multiply;flex-shrink:0}
+  .chinzanso-stamp svg{width:100%;height:100%;display:block}
+
+  .t-stub .admit{font-family:var(--serif-en);font-weight:500;font-size:1.5rem;letter-spacing:.14em;line-height:1;color:var(--wine)}
+  .t-stub .admit small{display:block;margin-top:4px;font-size:10px;letter-spacing:.32em;color:#5a4a2a}
+  .t-stub .barcode{width:88%;height:30px;background:repeating-linear-gradient(90deg,var(--charcoal) 0 2px,transparent 2px 4px,var(--charcoal) 4px 5px,transparent 5px 8px,var(--charcoal) 8px 11px,transparent 11px 12px);opacity:.78}
+
+  /* 割符（わりふ）椿スタンプ：.ticket の直下に置き、ミシン目中央へ正確に配置 */
+  .warifu-seal{
+    position:absolute;
+    left:calc(100% - var(--stub) - 46px);
+    top:50%;
+    width:92px;
+    height:92px;
+    margin-top:-46px;
+    z-index:10;
+    pointer-events:none;
+    opacity:0;
+    transform:scale(2.2) rotate(-18deg);
+    will-change:transform,opacity;
+  }
+  .warifu-half{
+    position:absolute;
+    inset:0;
+    will-change:transform;
+  }
+  .warifu-half img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+    /* 白背景を透過し、チケットの紙質に朱肉インクを馴染ませる */
+    mix-blend-mode:multiply;
+  }
+  /* PC版：縦のミシン目に沿って左右に割れる */
+  .warifu-left{ clip-path:inset(0 50% 0 0); }
+  .warifu-right{ clip-path:inset(0 0 0 50%); }
+
+  @media (max-width:680px){
+    .t-head span:last-child{display:none}
+    .t-main{min-width:0}
+    .ticket{--stubH:164px;grid-template-columns:minmax(0,1fr);grid-template-rows:auto var(--stubH)}
+    .t-main{
+      -webkit-mask:radial-gradient(circle at 0 100%,var(--n1),var(--n2)) left/51% 100% no-repeat,radial-gradient(circle at 100% 100%,var(--n1),var(--n2)) right/51% 100% no-repeat;
+      mask:radial-gradient(circle at 0 100%,var(--n1),var(--n2)) left/51% 100% no-repeat,radial-gradient(circle at 100% 100%,var(--n1),var(--n2)) right/51% 100% no-repeat}
+    .t-stub{flex-direction:row;justify-content:space-around;padding:18px 20px;transform-origin:50% 0%;
+      -webkit-mask:radial-gradient(circle at 0 0,var(--n1),var(--n2)) left/51% 100% no-repeat,radial-gradient(circle at 100% 0,var(--n1),var(--n2)) right/51% 100% no-repeat;
+      mask:radial-gradient(circle at 0 0,var(--n1),var(--n2)) left/51% 100% no-repeat,radial-gradient(circle at 100% 0,var(--n1),var(--n2)) right/51% 100% no-repeat}
+    /* スマホ版の結合部ミシン目点線（横線） */
+    .t-stub::before{left:18px;right:18px;top:0;bottom:auto;border-left:none;border-top:2.5px dashed rgba(68,52,26,.68)}
+    .t-rip{top:auto;left:0;right:0;width:auto;height:7px;background-repeat:repeat-x;background-size:22px 7px}
+    .t-main .t-rip{bottom:0;top:auto;right:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 7'%3E%3Cpath d='M0 7 L2 2.5 L5 5 L8.5 1 L11 4.5 L14 0.5 L17 4 L19.5 1.5 L22 7 Z' fill='%23a08a5c' fill-opacity='.35'/%3E%3Cpath d='M0 7 L3 4.5 L6 6 L9 3.5 L12 6 L15 3 L18 5.5 L20 4 L22 7 Z' fill='%23fbf5e6'/%3E%3C/svg%3E")}
+    .t-stub .t-rip{top:0;bottom:auto;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 7'%3E%3Cpath d='M0 0 L2.5 4 L5.5 1.5 L8 6 L11.5 2.5 L14 6.5 L17 3 L19.5 5.5 L22 0 Z' fill='%23a08a5c' fill-opacity='.35'/%3E%3Cpath d='M0 0 L3 2.5 L6 1 L9 3.5 L12 1 L15 4 L18 1.5 L20 3 L22 0 Z' fill='%23fbf5e6'/%3E%3C/svg%3E")}
+    .chinzanso-stamp{width:92px;height:92px}
+    .t-stub .barcode{width:56px;height:54px}
+    .t-details{grid-template-columns:repeat(2,auto)}
+    .t-btn{width:100%;justify-content:center;padding:15px 18px}
+
+    /* スマホ版の割符スタンプ位置：横のミシン目の真上（中央）に正確に配置 */
+    .warifu-seal{
+      left:50%;
+      top:calc(100% - var(--stubH) - 46px);
+      margin-top:0;
+      margin-left:-46px;
+    }
+    /* スマホ版：横のミシン目に沿って上下に割れる */
+    .warifu-left{ clip-path:inset(0 0 50% 0); }
+    .warifu-right{ clip-path:inset(50% 0 0 0); }
+  }
+
+  footer{padding:0 20px 60px;text-align:center;font-family:var(--serif-en);font-size:12px;letter-spacing:.36em;text-transform:uppercase;color:rgba(236,227,208,.5)}
+  footer .rule{margin-bottom:22px}
+
+  html.js [data-reveal]{opacity:0}
+  html.js .hero .hero-kicker,html.js .hero .hero-frame,html.js .hero .hero-plate,html.js .hero .scroll-cue,html.js .spot{opacity:0}
+
+  @media (prefers-reduced-motion:reduce){
+    html.js [data-reveal],html.js .mch,html.js .msg-sign,html.js .hero *{opacity:1!important}
+    html.js .spot{opacity:1!important}
+    .quill,.nib-glow,.sparkle-canvas{display:none}
+    .scroll-cue span::after{animation:none}
+  }
+</style>
+</head>
+<body>
+<canvas id="ink" aria-hidden="true"></canvas>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="mark"><i aria-hidden="true"></i>P.N.E. No.0515</div>
+  <a href="#rsvp">RSVP</a>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="spot-wrap" aria-hidden="true"><div class="spot"></div></div>
+    <div class="floor-light" aria-hidden="true"></div>
+    <p class="hero-kicker">Private Night Exhibition<span>夜の美術館 特別展</span></p>
+    <div class="hero-frame-wrap">
+      <figure class="hero-frame frame" style="margin:0">
+        <div class="mat">
+          <div class="art hero-art">
+            <img src="./img/hero-ink.png" alt="深いミッドナイトブルーとワイン色に金の筋が流れる、アルコールインクアートの抽象画">
+            <div class="hero-title">
+              <h1 class="hero-names" id="hero-title" aria-label="Taro &amp; Hanako">
+                <span class="split" data-text="Taro"></span>
+                <span class="amp split" data-text="&amp;"></span>
+                <span class="split" data-text="Hanako"></span>
+              </h1>
+              <p class="hero-date"><time datetime="2027-05-15">2027.05.15</time></p>
+            </div>
+          </div>
+        </div>
+      </figure>
+      <div class="plate hero-plate">
+        <span class="fig">Featured Work</span>
+        <span class="ttl">ふたりの肖像 — 結婚式</span>
+        <span class="meta">Mixed media on time &amp; love, 2027</span>
+      </div>
+    </div>
+    <a class="scroll-cue" href="#countdown">Scroll<span aria-hidden="true"></span></a>
+  </section>
+
+  <!-- COUNTDOWN -->
+  <section class="countdown" id="countdown" aria-label="開演までのカウントダウン">
+    <div class="cd-panel" data-reveal>
+      <p class="cd-kicker">Until The Opening Night</p>
+      <div class="cd-grid">
+        <div class="cd-unit"><span id="cd-days">000</span><small>Days</small></div>
+        <div class="cd-colon">:</div>
+        <div class="cd-unit"><span id="cd-hours">00</span><small>Hours</small></div>
+        <div class="cd-colon">:</div>
+        <div class="cd-unit"><span id="cd-mins">00</span><small>Mins</small></div>
+        <div class="cd-colon">:</div>
+        <div class="cd-unit"><span id="cd-secs">00</span><small>Secs</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MESSAGE -->
+  <section class="message" id="message" aria-labelledby="msg-title">
+    <p class="room" data-reveal>Room I — Greeting</p>
+    <h2 class="sec-title" id="msg-title" data-reveal>Message<small>ごあいさつ</small></h2>
+    <div class="msg-stage">
+      <p class="sr-only" id="msg-full"></p>
+      <p class="msg-text" aria-hidden="true"></p>
+      <canvas class="sparkle-canvas" aria-hidden="true"></canvas>
+      <span class="nib-glow" aria-hidden="true"></span>
+      <div class="quill" aria-hidden="true">
+        <svg viewBox="0 0 120 160">
+          <defs>
+            <linearGradient id="qg" x1="0" y1="1" x2="1" y2="0">
+              <stop offset="0" stop-color="#6e5a32"/>
+              <stop offset=".3" stop-color="#e6cf98"/>
+              <stop offset=".55" stop-color="#b8995a"/>
+              <stop offset=".8" stop-color="#f1deac"/>
+              <stop offset="1" stop-color="#c7aa6c"/>
+            </linearGradient>
+            <linearGradient id="qs" x1="0" y1="1" x2="1" y2="0">
+              <stop offset="0" stop-color="#fff4d6" stop-opacity=".2"/>
+              <stop offset="1" stop-color="#fff4d6" stop-opacity=".9"/>
+            </linearGradient>
+            <linearGradient id="nibg" x1="0" y1="1" x2="1" y2="0">
+              <stop offset="0" stop-color="#fbeec6"/>
+              <stop offset=".5" stop-color="#b8995a"/>
+              <stop offset="1" stop-color="#5a4a2a"/>
+            </linearGradient>
+          </defs>
+          <path d="M15 136 C 6 100, 34 46, 116 2 C 98 34, 86 70, 66 96 C 52 114, 36 128, 23 139 Z" fill="url(#qg)"/>
+          <path d="M28 120 l-11 1 M36 106 l-13 -1 M45 92 l-13 -3 M55 77 l-12 -4 M66 62 l-11 -5 M78 46 l-9 -6 M90 31 l-7 -6 M40 118 l10 -2 M50 104 l12 -4 M62 88 l12 -6 M74 72 l11 -7 M86 54 l9 -8" stroke="#3d3018" stroke-width=".9" stroke-linecap="round" opacity=".38" fill="none"/>
+          <path d="M17 138 C 36 104, 66 56, 116 2" stroke="url(#qs)" stroke-width="1.4" fill="none"/>
+          <path d="M5 157 L 14 136 L 24 140 Z" fill="url(#nibg)" stroke="#f1deac" stroke-width=".6"/>
+          <path d="M5 157 L 18 139" stroke="#2a2418" stroke-width=".7"/>
+        </svg>
+      </div>
+    </div>
+    <p class="msg-sign">Taro &amp; Hanako<small>太郎 ・ 花子</small></p>
+  </section>
+
+  <!-- PROFILE -->
+  <section class="profile" id="profile" aria-labelledby="prof-title">
+    <p class="room" data-reveal>Room II — Artists</p>
+    <h2 class="sec-title" id="prof-title" data-reveal>Profile<small>ふたりのプロフィール</small></h2>
+    <div class="profile-grid">
+      <article class="artist-card" data-reveal>
+        <div class="artist-portrait frame">
+          <div class="mat">
+            <div class="art">
+              <img src="./img/groom.png" alt="新郎 太郎のポートレート" loading="lazy">
+            </div>
+          </div>
+        </div>
+        <p class="artist-role">Groom</p>
+        <h3 class="artist-name">Taro Yamada<small>山田 太郎</small></h3>
+        <p class="artist-bio">
+          1995年東京都生まれ。休日はカメラを片手に夜の街を散歩したり、珈琲を淹れて過ごしています。皆様と乾杯できる夜を心から楽しみにしています。
+        </p>
+        <ul class="artist-meta">
+          <li><span>Hobby</span>夜景撮影・自家焙煎珈琲</li>
+          <li><span>Favorite</span>ジャズ・ウイスキー</li>
+        </ul>
+      </article>
+
+      <article class="artist-card" data-reveal>
+        <div class="artist-portrait frame">
+          <div class="mat">
+            <div class="art">
+              <img src="./img/bride.png" alt="新婦 花子のポートレート" loading="lazy">
+            </div>
+          </div>
+        </div>
+        <p class="artist-role">Bride</p>
+        <h3 class="artist-name">Hanako Sato<small>佐藤 花子</small></h3>
+        <p class="artist-bio">
+          1996年神奈川県生まれ。美術館めぐりと抽象画・夜景を眺める時間が大好きです。ふたりの大切な皆様に感謝をお伝えできる特別な一日にしたいです。
+        </p>
+        <ul class="artist-meta">
+          <li><span>Hobby</span>美術館鑑賞・アルコールインク</li>
+          <li><span>Favorite</span>星降る夜空・季節の花</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery" aria-labelledby="gal-title">
+    <p class="room" data-reveal>Room III — Collection</p>
+    <h2 class="sec-title" id="gal-title" data-reveal>Gallery<small>ふたりの所蔵作品</small></h2>
+    <div class="works">
+      <figure class="work" data-speed="0.6">
+        <div class="frame"><div class="mat"><div class="art"><img src="./img/fig01.png" alt="夜の街の光の中、手をつないで歩くふたりの後ろ姿" loading="lazy"></div></div></div>
+        <figcaption class="plate">
+          <span class="fig">Fig.01</span>
+          <span class="ttl">はじまりの夜</span>
+          <span class="meta">First Encounter — Tokyo, 2019</span>
+        </figcaption>
+      </figure>
+      <figure class="work" data-speed="1.3">
+        <div class="frame"><div class="mat"><div class="art"><img src="./img/fig02.png" alt="金の指輪をはめたふたりの手がスポットライトに照らされている" loading="lazy"></div></div></div>
+        <figcaption class="plate">
+          <span class="fig">Fig.02</span>
+          <span class="ttl">ふたつの約束</span>
+          <span class="meta">The Promise — Gold on skin, 2025</span>
+        </figcaption>
+      </figure>
+      <figure class="work" data-speed="0.9">
+        <div class="frame"><div class="mat"><div class="art"><img src="./img/fig03.png" alt="白いバラと深紅のダリアのブーケを描いた静物画" loading="lazy"></div></div></div>
+        <figcaption class="plate">
+          <span class="fig">Fig.03</span>
+          <span class="ttl">花のための静物</span>
+          <span class="meta">Still Life with Bouquet, 2026</span>
+        </figcaption>
+      </figure>
+      <figure class="work" data-speed="1.5">
+        <div class="frame"><div class="mat"><div class="art"><img src="./img/fig04.png" alt="夜景の見える窓辺で乾杯するふたつのシャンパングラス" loading="lazy"></div></div></div>
+        <figcaption class="plate">
+          <span class="fig">Fig.04</span>
+          <span class="ttl">乾杯の窓辺</span>
+          <span class="meta">A Toast to the Night, 2027</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- INFORMATION -->
+  <section class="info" id="info" aria-labelledby="info-title">
+    <p class="room" data-reveal>Room IV — Information</p>
+    <h2 class="sec-title" id="info-title" data-reveal>Exhibition Info<small>開催概要</small></h2>
+    <dl class="info-board" data-reveal>
+      <div class="info-row"><dt>Date</dt><dd><span class="en">2027.05.15</span> Saturday<br>2027年5月15日（土）<br><a id="gcal-link" href="#" target="_blank" rel="noopener noreferrer">+ Googleカレンダーに追加</a></dd></div>
+      <div class="info-row"><dt>Opening</dt><dd id="opening-schedule">受付 16:30 ／ 挙式 17:00 ／ 披露宴 18:00</dd></div>
+      <div class="info-row"><dt>Venue</dt><dd>Hotel Chinzanso Tokyo — ホテル椿山荘東京<br>〒112-8680 東京都文京区関口 2-10-8<br><a href="#access">Access →</a></dd></div>
+      <div class="info-row"><dt>Dress Code</dt><dd>Black Tie Optional — 夜の美術館・庭園にふさわしい装いでお越しください</dd></div>
+    </dl>
+  </section>
+
+  <!-- ACCESS (ホテル椿山荘東京・画像クリックで現在地からルート案内) -->
+  <section class="access" id="access" aria-labelledby="access-title">
+    <p class="room" data-reveal>Room V — Access</p>
+    <h2 class="sec-title" id="access-title" data-reveal>Access<small>会場のご案内</small></h2>
+    <div class="access-grid">
+      <figure class="map-work" data-reveal>
+        <div class="frame"><div class="mat">
+          <a class="map-art-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E3%83%9B%E3%83%86%E3%83%AB%E6%A4%BF%E5%B1%B1%E8%8D%98%E6%9D%B1%E4%BA%AC" target="_blank" rel="noopener noreferrer" aria-label="Googleマップで現在地からホテル椿山荘東京までの道順を開く">
+            <img src="./img/map.png" alt="ホテル椿山荘東京周辺の地図。中央の金色のピンがホテル椿山荘東京" loading="lazy">
+            <span class="map-pin" aria-hidden="true">
+              <span class="map-pin-dot"></span>
+              <span class="map-pin-label">Hotel Chinzanso Tokyo</span>
+            </span>
+            <span class="map-tap-hint" aria-hidden="true">Tap for Directions &rarr;</span>
+          </a>
+        </div></div>
+        <figcaption class="plate">
+          <span class="fig">Fig.05</span>
+          <span class="ttl">ホテル椿山荘東京への道しるべ</span>
+          <span class="meta">Cartography of the Night, 2027</span>
+        </figcaption>
+      </figure>
+      <div class="access-body" data-reveal>
+        <p class="venue-name">Hotel Chinzanso Tokyo<small>ホテル椿山荘東京</small></p>
+        <address class="venue-addr">〒112-8680<br>東京都文京区関口 2-10-8 ／ TEL 03-3943-1111</address>
+        <ul class="routes">
+          <li><span class="label">Train<span>電車</span></span><p>東京メトロ有楽町線「江戸川橋駅」1a出口より徒歩約10分</p></li>
+          <li><span class="label">Bus / Taxi<span>バス・タクシー</span></span><p>JR山手線「目白駅」より都営バス（白61系統）約10分「ホテル椿山荘東京前」下車／タクシー約10分</p></li>
+          <li><span class="label">Shuttle<span>シャトルバス</span></span><p>土日祝は「池袋駅」西口より無料シャトルバスが運行しております（約20分）</p></li>
+        </ul>
+        <a class="map-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=%E3%83%9B%E3%83%86%E3%83%AB%E6%A4%BF%E5%B1%B1%E8%8D%98%E6%9D%B1%E4%BA%AC" target="_blank" rel="noopener noreferrer">
+          Route from Current Location
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISITOR GUIDE / Q&A -->
+  <section class="guide" id="guide" aria-labelledby="guide-title">
+    <p class="room" data-reveal>Room VI — Visitor Guide</p>
+    <h2 class="sec-title" id="guide-title" data-reveal>Q &amp; A<small>ゲストの皆様へ</small></h2>
+    <div class="qa-list" data-reveal>
+      <details class="qa-item">
+        <summary>ご祝儀について（事前決済・当日持参）</summary>
+        <div class="qa-ans">
+          出欠回答フォームにて「クレジットカードによる事前決済」または「当日ご祝儀袋でのご持参」のいずれかをお選びいただけます。遠方からお越しの方や身軽にご参加されたい方は、ぜひ事前決済もご活用ください。
+        </div>
+      </details>
+      <details class="qa-item">
+        <summary>更衣室・クロークは利用できますか？</summary>
+        <div class="qa-ans">
+          はい、ホテル館内のクロークおよびご列席者様用更衣室を15:30よりご利用いただけます。大きなお荷物やコート類はお気軽にお預けください。
+        </div>
+      </details>
+      <details class="qa-item">
+        <summary>食物アレルギーや食事制限がある場合はどうすればよいですか？</summary>
+        <div class="qa-ans">
+          出欠回答フォーム内にアレルギー・苦手食材の入力欄がございますので、そちらへご記入ください。ホテルシェフと相談のうえ個別メニューをご用意いたします。
+        </div>
+      </details>
+      <details class="qa-item">
+        <summary>服装（ドレスコード）に決まりはありますか？</summary>
+        <div class="qa-ans">
+          フォーマル・セミフォーマルでお越しください。夜の美術館と庭園のライトアップをテーマにしておりますので、ダークトーンやシックな装い、華やかなアクセサリーなども大歓迎です。
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- RSVP -->
+  <section class="rsvp" id="rsvp" aria-labelledby="rsvp-title">
+    <p class="room" data-reveal>Admission</p>
+    <h2 class="sec-title" id="rsvp-title" data-reveal>R.S.V.P.<small>ご出欠のお知らせ</small></h2>
+    <div class="ticket-wrap">
+      <article class="ticket" aria-label="鑑賞チケット">
+        <!-- 割符（わりふ）椿スタンプ：本券と半券の境界（ミシン目）の真上に配置 -->
+        <div class="warifu-seal" id="warifu-seal" aria-hidden="true">
+          <div class="warifu-half warifu-left">
+            <img src="./img/images_stamp.png" alt="">
+          </div>
+          <div class="warifu-half warifu-right">
+            <img src="./img/images_stamp.png" alt="">
+          </div>
+        </div>
+
+        <div class="t-main">
+          <div class="t-head"><span>Admission Ticket</span><span>Hotel Chinzanso Tokyo</span></div>
+          <p class="t-title">Taro &amp; Hanako</p>
+          <p class="t-sub">結婚式 ・ 披露宴 ご招待券</p>
+          <dl class="t-details">
+            <div><dt>Date</dt><dd>05.15 Sat</dd></div>
+            <div><dt>Open</dt><dd>16:30</dd></div>
+            <div><dt>Start</dt><dd>17:00</dd></div>
+          </dl>
+          <p class="t-note"><span class="nb">お手数ではございますが</span> <span class="nb"><strong>2027年4月15日</strong> までに</span><br><span class="nb">下記よりご出欠を</span><span class="nb">お知らせください</span></p>
+          <a id="rsvp-btn" class="t-btn" href="https://forms.gle/your-form-id">
+            出欠を回答する <span class="en">RSVP</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 12h15M14 6l6 6-6 6"/></svg>
+          </a>
+          <span class="t-rip" aria-hidden="true"></span>
+        </div>
+
+        <div class="t-stub" aria-hidden="true">
+          <!-- （半券の中身はそのまま） -->
+          <span class="t-rip"></span>
+          <span class="no">No. 0515</span>
+
+          <!-- ご共有いただいた「HOTEL 椿山荘 CHINZANSO TOKYO」朱肉スタンプ風ロゴ -->
+          <div class="chinzanso-stamp">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="100" cy="100" r="93" fill="none" stroke="#9e2829" stroke-width="4.5"/>
+              <circle cx="100" cy="100" r="88" fill="none" stroke="#9e2829" stroke-width="1" opacity="0.55"/>
+              <text x="100" y="57" text-anchor="middle" fill="#9e2829" font-family="'Cormorant Garamond', Georgia, serif" font-size="25" letter-spacing="3" font-weight="500">HOTEL</text>
+              <text x="100" y="106" text-anchor="middle" fill="#9e2829" font-family="'Shippori Mincho', 'Hiragino Mincho ProN', serif" font-size="42" letter-spacing="5" font-weight="600">椿山荘</text>
+              <text x="100" y="135" text-anchor="middle" fill="#9e2829" font-family="'Cormorant Garamond', Georgia, serif" font-size="18" letter-spacing="2.2" font-weight="500">CHINZANSO</text>
+              <text x="100" y="164" text-anchor="middle" fill="#9e2829" font-family="'Cormorant Garamond', Georgia, serif" font-size="26" letter-spacing="3.5" font-weight="500">TOKYO</text>
+            </svg>
+          </div>
+
+          <span class="admit">ADMIT<small>Private Night</small></span>
+          <span class="barcode"></span>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="rule" aria-hidden="true"><span></span></div>
+  Curated by Taro &amp; Hanako &mdash; 2027
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script>
+(function(){
+  'use strict';
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const rand = (a,b)=>a+Math.random()*(b-a);
+  const clamp01 = v=>v<0?0:v>1?1:v;
+
+  /* =========================================================
+     0. URLパラメータ出し分け・カウントダウン・Googleカレンダー
+     ========================================================= */
+  (function initUtilities(){
+    const params = new URLSearchParams(location.search);
+    const g = params.get('g');
+    const groups = {
+      family: {
+        schedule: '【ご親族様】集合 16:00（親族控室） ／ 挙式 17:00 ／ 披露宴 18:00',
+        rsvpUrl: 'https://forms.gle/your-family-form-id'
+      },
+      default: {
+        schedule: '受付 16:30 ／ 挙式 17:00 ／ 披露宴 18:00',
+        rsvpUrl: 'https://forms.gle/your-form-id'
+      }
+    };
+    const cur = groups[g] || groups.default;
+    const schedEl = document.getElementById('opening-schedule');
+    const rsvpEl = document.getElementById('rsvp-btn');
+    if(schedEl) schedEl.textContent = cur.schedule;
+    if(rsvpEl) rsvpEl.href = cur.rsvpUrl;
+
+    const target = new Date('2027-05-15T17:00:00+09:00').getTime();
+    const elD = document.getElementById('cd-days');
+    const elH = document.getElementById('cd-hours');
+    const elM = document.getElementById('cd-mins');
+    const elS = document.getElementById('cd-secs');
+    function tick(){
+      const diff = Math.max(0, target - Date.now());
+      elD.textContent = String(Math.floor(diff / 86400000)).padStart(3, '0');
+      elH.textContent = String(Math.floor((diff / 3600000) % 24)).padStart(2, '0');
+      elM.textContent = String(Math.floor((diff / 60000) % 60)).padStart(2, '0');
+      elS.textContent = String(Math.floor((diff / 1000) % 60)).padStart(2, '0');
+    }
+    tick();
+    setInterval(tick, 1000);
+
+    const calTitle = encodeURIComponent('Taro & Hanako 結婚式 (ホテル椿山荘東京)');
+    const calDates = '20270515T073000Z/20270515T113000Z';
+    const calLoc = encodeURIComponent('東京都文京区関口2-10-8 ホテル椿山荘東京');
+    const calDet = encodeURIComponent(cur.schedule);
+    const gcalEl = document.getElementById('gcal-link');
+    if(gcalEl){
+      gcalEl.href = `https://www.google.com/calendar/render?action=TEMPLATE&text=${calTitle}&dates=${calDates}&location=${calLoc}&details=${calDet}`;
+    }
+  })();
+
+  /* =========================================================
+     1. Alcohol-ink background
+     ========================================================= */
+  (function ink(){
+    const c = document.getElementById('ink'); const ctx = c.getContext('2d');
+    const S = 0.14; let w=0,h=0;
+    function resize(){ w=c.width=Math.max(120, Math.ceil(innerWidth*S)); h=c.height=Math.max(120, Math.ceil(innerHeight*S)); }
+    resize(); addEventListener('resize', resize);
+
+    const defs = [
+      {c:[20,48,128],a:.38,R:.42},{c:[10,22,70],a:.52,R:.48},{c:[104,22,48],a:.32,R:.36},
+      {c:[70,14,36],a:.38,R:.40},{c:[196,158,86],a:.18,R:.26},{c:[26,70,140],a:.24,R:.32}
+    ];
+    const blobs = defs.map(d=>{
+      const sz = 128, sc = document.createElement('canvas'); sc.width = sc.height = sz;
+      const sctx = sc.getContext('2d');
+      const g = sctx.createRadialGradient(sz/2,sz/2,0,sz/2,sz/2,sz/2);
+      const [r,gg,bb] = d.c;
+      g.addColorStop(0, `rgba(${r},${gg},${bb},${d.a})`);
+      g.addColorStop(.55, `rgba(${r},${gg},${bb},${d.a*.45})`);
+      g.addColorStop(1, `rgba(${r},${gg},${bb},0)`);
+      sctx.fillStyle = g; sctx.fillRect(0,0,sz,sz);
+      return {...d, img:sc, px:rand(0,6.28), py:rand(0,6.28), sx:rand(.4,1.0), sy:rand(.4,1.0)};
+    });
+
+    let frame=0;
+    function draw(now){
+      requestAnimationFrame(draw);
+      if(document.hidden || (reduce && frame>0)) return;
+      if((frame++ % 4) !== 0) return;
+      const T = now*0.00007;
+      ctx.globalCompositeOperation='source-over';
+      ctx.fillStyle='#070a14'; ctx.fillRect(0,0,w,h);
+      ctx.globalCompositeOperation='lighter';
+      const M = Math.max(w,h);
+      for(const b of blobs){
+        const cx = w*(.5+.42*Math.sin(T*b.sx+b.px));
+        const cy = h*(.5+.44*Math.cos(T*b.sy+b.py));
+        const d = b.R*M*2.4;
+        ctx.drawImage(b.img, cx - d/2, cy - d/2, d, d);
+      }
+    }
+    requestAnimationFrame(draw);
+  })();
+
+  /* =========================================================
+     2. Night sky
+     ========================================================= */
+  window.fireworks = (function sky(){
+    const c=document.getElementById('sky'); const ctx=c.getContext('2d');
+    let W,H,dpr; const stars=[], bokeh=[], rockets=[], sparks=[], flashes=[];
+    function sprite(r, rgb, rim){
+      const d=Math.ceil(r*2+4), s=document.createElement('canvas'); s.width=s.height=d;
+      const g=s.getContext('2d'), gr=g.createRadialGradient(d/2,d/2,0,d/2,d/2,r);
+      if(rim){ gr.addColorStop(0,`rgba(${rgb},.45)`); gr.addColorStop(.78,`rgba(${rgb},.6)`); gr.addColorStop(.9,`rgba(${rgb},.85)`); gr.addColorStop(1,`rgba(${rgb},0)`); }
+      else { gr.addColorStop(0,`rgba(${rgb},1)`); gr.addColorStop(.25,`rgba(${rgb},.55)`); gr.addColorStop(1,`rgba(${rgb},0)`); }
+      g.fillStyle=gr; g.beginPath(); g.arc(d/2,d/2,r,0,Math.PI*2); g.fill(); return s;
+    }
+    const starSpr = sprite(12,'255,246,226',false);
+    const bokehSpr = ['255,196,120','236,206,150','170,190,255','255,160,120'].map(col=>sprite(28,col,true));
+    const GOLDS=['255,216,150','244,204,124','255,238,204','220,176,96'];
+
+    function init(){
+      dpr=Math.min(devicePixelRatio||1, 1.25); W=innerWidth; H=innerHeight;
+      c.width=W*dpr; c.height=H*dpr; ctx.setTransform(dpr,0,0,dpr,0,0);
+      stars.length=0; bokeh.length=0;
+      const n=Math.min(140, Math.round(W*H/7000));
+      for(let i=0;i<n;i++) stars.push({x:Math.random()*W,y:Math.random()*H*1.2,r:Math.pow(Math.random(),2.4)*1.5+.25,ph:rand(0,6.28),sp:rand(.6,2.0),d:rand(.2,1)});
+      const b=W<700?14:24;
+      for(let i=0;i<b;i++) bokeh.push(newBokeh(true));
+    }
+    function newBokeh(any){
+      return {x:Math.random()*W, y:any? H*rand(.5,1.1) : H+60, r:Math.pow(Math.random(),1.6)*26+5, vx:rand(-.05,.05), vy:-rand(.02,.08),
+        a:rand(.08,.30), ph:rand(0,6.28), spr:bokehSpr[(Math.random()*bokehSpr.length)|0]};
+    }
+    init(); addEventListener('resize', init);
+
+    function launch(x,ty){
+      x = x ?? rand(W*.15,W*.85); ty = ty ?? rand(H*.12,H*.42);
+      const g=.055, vy=-Math.sqrt(2*g*(H-ty));
+      rockets.push({x,y:H+6,vx:rand(-.4,.4),vy,g,trail:[]});
+    }
+    function explode(x,y){
+      const type=Math.random()<.42?'willow':'peony';
+      const count = type==='willow'? 48 : (W<700? 48 : 72);
+      const base = type==='willow'? rand(2.2,2.8) : rand(2.6,3.4);
+      const col = GOLDS[(Math.random()*GOLDS.length)|0];
+      for(let i=0;i<count;i++){
+        const a=i/count*Math.PI*2+rand(-.05,.05), s=base*rand(.82,1.04);
+        sparks.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,life:1,decay:type==='willow'?rand(.0055,.008):rand(.011,.016),
+          drag:type==='willow'?.982:.968,grav:type==='willow'?.022:.03,col,glit:Math.random()<.28,hist:[]});
+      }
+      if(type==='peony'){
+        for(let i=0;i<20;i++){ const a=rand(0,6.28), s=rand(.6,1.4);
+          sparks.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,life:1,decay:rand(.016,.022),drag:.96,grav:.02,col:'255,250,236',glit:true,hist:[]}); }
+      }
+      flashes.push({x,y,life:1});
+    }
+    let next=performance.now()+2800, last=performance.now(), scrollY0=0;
+    addEventListener('scroll',()=>{scrollY0=scrollY},{passive:true});
+
+    function frame(now){
+      requestAnimationFrame(frame);
+      if(document.hidden) { last=now; return; }
+      const k=Math.min(3,(now-last)/16.67); last=now;
+      ctx.clearRect(0,0,W,H);
+      const t=now/1000;
+
+      ctx.globalCompositeOperation='lighter';
+      for(const s of stars){
+        const tw=.3+.7*(.5+.5*Math.sin(t*s.sp+s.ph));
+        let y=(s.y - scrollY0*.06*s.d) % (H*1.2); if(y<0) y+=H*1.2;
+        const sz=s.r*6;
+        ctx.globalAlpha=tw*(.45+.55*s.d);
+        ctx.drawImage(starSpr,s.x-sz/2,y-sz/2,sz,sz);
+      }
+      for(let i=0;i<bokeh.length;i++){
+        const b=bokeh[i];
+        if(!reduce){ b.x+=b.vx*k; b.y+=b.vy*k; }
+        if(b.y<H*.35||b.x<-80||b.x>W+80) bokeh[i]=newBokeh(false);
+        const fadeTop=clamp01((b.y-H*.35)/(H*.25));
+        ctx.globalAlpha=b.a*(.7+.3*Math.sin(t*.6+b.ph))*fadeTop;
+        const d=b.r*2; ctx.drawImage(b.spr,b.x-b.r,b.y-b.r,d,d);
+      }
+      ctx.globalAlpha=1;
+
+      if(!reduce && now>next){ launch(); next=now+rand(3600,6800); }
+
+      for(let i=rockets.length-1;i>=0;i--){
+        const r=rockets[i];
+        r.trail.push([r.x,r.y]); if(r.trail.length>8) r.trail.shift();
+        r.vy+=r.g*k; r.x+=r.vx*k; r.y+=r.vy*k;
+        ctx.strokeStyle='rgba(255,226,170,.5)'; ctx.lineWidth=1.2; ctx.beginPath();
+        ctx.moveTo(r.trail[0][0],r.trail[0][1]); ctx.lineTo(r.x,r.y); ctx.stroke();
+        ctx.globalAlpha=.9; ctx.drawImage(starSpr,r.x-6,r.y-6,12,12); ctx.globalAlpha=1;
+        if(r.vy>=-.4){ explode(r.x,r.y); rockets.splice(i,1); }
+      }
+      for(let i=flashes.length-1;i>=0;i--){
+        const f=flashes[i]; f.life-=.055*k; if(f.life<=0){flashes.splice(i,1);continue;}
+        const R=110*(1.2-f.life); const g=ctx.createRadialGradient(f.x,f.y,0,f.x,f.y,R);
+        g.addColorStop(0,`rgba(255,236,196,${.25*f.life})`); g.addColorStop(1,'rgba(255,236,196,0)');
+        ctx.fillStyle=g; ctx.fillRect(f.x-R,f.y-R,R*2,R*2);
+      }
+      ctx.lineCap='round';
+      for(let i=sparks.length-1;i>=0;i--){
+        const p=sparks[i];
+        p.hist.push(p.x,p.y); if(p.hist.length>8) p.hist.splice(0,2);
+        const dk=Math.pow(p.drag,k); p.vx*=dk; p.vy*=dk; p.vy+=p.grav*k;
+        p.x+=p.vx*k; p.y+=p.vy*k; p.life-=p.decay*k;
+        if(p.life<=0){sparks.splice(i,1);continue;}
+        const a=p.life*p.life;
+        ctx.strokeStyle=`rgba(${p.col},${a*.9})`; ctx.lineWidth=1.3;
+        ctx.beginPath(); ctx.moveTo(p.hist[0],p.hist[1]); ctx.lineTo(p.x,p.y); ctx.stroke();
+        if(p.glit && p.life<.6 && Math.random()<.4){ ctx.globalAlpha=a+.3; ctx.drawImage(starSpr,p.x-4,p.y-4,8,8); ctx.globalAlpha=1; }
+      }
+      ctx.globalCompositeOperation='source-over';
+    }
+    requestAnimationFrame(frame);
+
+    return function(n=1){
+      if(reduce) return;
+      for(let i=0;i<n;i++) setTimeout(()=>launch(W*(.2+.6*(n===1?.5:i/(n-1)))+rand(-40,40), rand(H*.12,H*.32)), i*420);
+    };
+  })();
+
+  if(!window.gsap || !window.ScrollTrigger){ document.documentElement.classList.remove('js'); return; }
+  gsap.registerPlugin(ScrollTrigger);
+
+  /* =========================================================
+     3. HERO
+     ========================================================= */
+  document.querySelectorAll('.split').forEach(el=>{
+    const txt=el.dataset.text; el.textContent='';
+    [...txt].forEach(ch=>{ const s=document.createElement('span'); s.className='ch'; s.setAttribute('aria-hidden','true'); s.textContent=ch; el.appendChild(s); });
+  });
+
+  if(reduce){
+    gsap.set('.mch',{opacity:1});
+  } else {
+    const tl=gsap.timeline({delay:.3,defaults:{ease:'power3.out'}});
+    tl.set('.hero-names .ch',{opacity:0,yPercent:60})
+      .set('.hero-date',{opacity:0,letterSpacing:'.8em'})
+      .set('.hero-art img',{scale:1.18,opacity:.15})
+      .to('.spot',{opacity:.85,duration:.09,ease:'none'})
+      .to('.spot',{opacity:.15,duration:.07,ease:'none'})
+      .to('.spot',{opacity:1,duration:1.4,ease:'power2.out'})
+      .fromTo('.hero-kicker',{opacity:0,y:-10},{opacity:1,y:0,duration:1.2},'-=1.1')
+      .fromTo('.hero-frame',{opacity:0,y:30,scale:.97},{opacity:1,y:0,scale:1,duration:1.8,ease:'expo.out'},'-=1.2')
+      .to('.hero-art img',{scale:1,opacity:1,duration:2.6,ease:'power2.out'},'<')
+      .to('.hero-names .ch',{opacity:1,yPercent:0,duration:1.4,stagger:{each:.065,from:'start'},ease:'expo.out'},'-=2.0')
+      .to('.hero-date',{opacity:1,letterSpacing:'.42em',duration:1.6,ease:'expo.out'},'-=1.1')
+      .fromTo('.hero-plate',{opacity:0,y:12},{opacity:1,y:0,duration:1.0},'-=1.2')
+      .fromTo('.scroll-cue',{opacity:0},{opacity:1,duration:.8},'-=.5')
+      .add(()=>window.fireworks(2),'-=1.3');
+
+    gsap.to('.hero-frame-wrap',{yPercent:-12,scale:.94,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+    gsap.to('.spot-wrap',{opacity:.25,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  }
+
+  /* =========================================================
+     4. MESSAGE (2行ずつ進行 ＋ ペン先追従キラキラ)
+     ========================================================= */
+  const MESSAGE_BLOCKS = [
+    [
+      '皆様にはお健やかにお過ごしのことと',
+      'お慶び申し上げます'
+    ],
+    [
+      'このたび 私たちは',
+      '結婚式を挙げることになりました'
+    ],
+    [
+      '夜の美術館をめぐるように',
+      'ふたりの歩んできた時間を'
+    ],
+    [
+      'ささやかな展示としてご覧いただけましたら',
+      'この上ない喜びです'
+    ],
+    [
+      'ご多用中 誠に恐縮ではございますが',
+      'ぜひご列席いただきたく ご案内申し上げます'
+    ]
+  ];
+
+  const stage=document.querySelector('.msg-stage');
+  const textEl=document.querySelector('.msg-text');
+  const quill=document.querySelector('.quill');
+  const glow=document.querySelector('.nib-glow');
+  const spCanvas=document.querySelector('.sparkle-canvas');
+  const spCtx=spCanvas.getContext('2d');
+
+  document.getElementById('msg-full').textContent=MESSAGE_BLOCKS.flat().join(' ');
+
+  const allChars=[];
+  const blockRows=[];
+
+  MESSAGE_BLOCKS.forEach((pair, bIdx)=>{
+    if(bIdx > 0){
+      const gap=document.createElement('span');
+      gap.className='mline gap';
+      textEl.appendChild(gap);
+    }
+    const rowsInBlock=[];
+    pair.forEach(line=>{
+      const ln=document.createElement('span');
+      ln.className='mline';
+      const lineChars=[];
+      [...line].forEach(ch=>{
+        const s=document.createElement('span');
+        s.className='mch';
+        s.textContent = ch===' ' ? '\u3000' : ch;
+        s.dataset.space = ch===' ' ? '1':'';
+        ln.appendChild(s);
+        allChars.push(s);
+        lineChars.push(s);
+      });
+      textEl.appendChild(ln);
+      rowsInBlock.push(lineChars);
+    });
+    const guide = (rowsInBlock[1] && rowsInBlock[1].length > rowsInBlock[0].length)
+      ? rowsInBlock[1] : rowsInBlock[0];
+    blockRows.push({ r1: rowsInBlock[0], r2: rowsInBlock[1] || [], guide });
+  });
+
+  const WRITE=0.11, WRITE_SPACE=0.055, MOVE_SAME=0.012, MOVE_BLOCK=0.85, REVEAL=1.15, INTRO=1.2, OUTRO=1.5;
+  let segs=[], total=0;
+  let charSchedules=[];
+
+  function measure(){
+    const dpr = Math.min(devicePixelRatio || 1, 1.5);
+    spCanvas.width = spCanvas.offsetWidth * dpr;
+    spCanvas.height = spCanvas.offsetHeight * dpr;
+    spCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    const nextSegs=[];
+    const nextSchedules=[];
+    let T=0;
+
+    blockRows.forEach((blk, bIdx)=>{
+      if(bIdx > 0){
+        const prevBlk = blockRows[bIdx - 1];
+        const prevLast = prevBlk.guide[prevBlk.guide.length - 1];
+        const currFirst = blk.guide[0];
+        nextSegs.push({
+          type: 'moveBlock',
+          fromEl: prevLast,
+          toEl: currFirst,
+          start: T,
+          dur: MOVE_BLOCK
+        });
+        T += MOVE_BLOCK;
+      }
+
+      const blockStart = T;
+      let blockDur = 0;
+      blk.guide.forEach((s, i)=>{
+        if(i > 0){
+          nextSegs.push({ type: 'moveChar', prevEl: blk.guide[i-1], currEl: s, start: T, dur: MOVE_SAME });
+          T += MOVE_SAME;
+          blockDur += MOVE_SAME;
+        }
+        const d = s.dataset.space ? WRITE_SPACE : WRITE;
+        nextSegs.push({ type: 'write', el: s, idxInLine: i, start: T, dur: d });
+        T += d;
+        blockDur += d;
+      });
+
+      [blk.r1, blk.r2].forEach((rowChars, rIdx)=>{
+        const len = Math.max(1, rowChars.length);
+        rowChars.forEach((chEl, cIdx)=>{
+          const ratio = cIdx / len;
+          const st = blockStart + ratio * blockDur + (rIdx * 0.18);
+          nextSchedules.push({ el: chEl, start: st, done: false });
+        });
+      });
+    });
+
+    nextSchedules.sort((a, b) => a.start - b.start);
+
+    if(!segs.length || !played){
+      segs = nextSegs;
+      charSchedules = nextSchedules;
+      total = T;
+    }
+  }
+
+  let played=false;
+  const BASE_Y=.80;
+  const getBox = el => ({ x: el.offsetLeft, y: el.offsetTop, w: el.offsetWidth, h: el.offsetHeight });
+  const startPt = p => ({ x: p.x + p.w * .05, y: p.y + p.h * BASE_Y });
+  const endPt   = p => ({ x: p.x + p.w * .95, y: p.y + p.h * BASE_Y });
+  const inOut = u => .5 - .5 * Math.cos(Math.PI * u);
+  const outCubic = u => 1 - Math.pow(1 - u, 3);
+
+  function penAt(t){
+    const firstBox = getBox(blockRows[0].guide[0]);
+    const lastGuide = blockRows[blockRows.length - 1].guide;
+    const lastBox = getBox(lastGuide[lastGuide.length - 1]);
+
+    if(t < 0){
+      const u = outCubic(clamp01((t + INTRO) / INTRO));
+      const s = startPt(firstBox);
+      return { x: s.x + (1 - u) * 75, y: s.y - (1 - u) * 100, rot: -24 + u * 18, op: u, ink: 0 };
+    }
+    if(t >= total){
+      const u = inOut(clamp01((t - total) / OUTRO));
+      const e = endPt(lastBox);
+      return { x: e.x + u * 65, y: e.y - u * 110, rot: -6 - u * 20, op: 1 - u, ink: 0 };
+    }
+
+    let lo=0, hi=segs.length-1;
+    while(lo < hi){ const m=(lo+hi+1)>>1; if(segs[m].start <= t) lo=m; else hi=m-1; }
+    const sg = segs[lo];
+    const u = clamp01((t - sg.start) / sg.dur);
+
+    if(sg.type === 'write'){
+      const p = getBox(sg.el);
+      const sp = !!sg.el.dataset.space;
+      const x = p.x + p.w * (.05 + .90 * u);
+      const phase = (sg.idxInLine + u) * 0.75;
+      const waveY = sp ? 0 : (Math.sin(phase) * p.h * 0.30 + Math.sin(u * Math.PI) * p.h * 0.12);
+      const y = p.y + p.h * (BASE_Y + 0.15) - waveY;
+      const rot = -6 + (sp ? 0 : Math.cos(phase) * 4.5);
+      return { x, y, rot, op: 1, ink: sp ? .2 : 1 };
+    }
+
+    if(sg.type === 'moveChar'){
+      const a = endPt(getBox(sg.prevEl)), b = startPt(getBox(sg.currEl));
+      return { x: a.x + (b.x - a.x) * u, y: a.y + (b.y - a.y) * u + getBox(sg.currEl).h * 0.15, rot: -6, op: 1, ink: 0.9 };
+    }
+
+    const a = endPt(getBox(sg.fromEl)), b = startPt(getBox(sg.toEl));
+    const e = inOut(u);
+    const lift = Math.sin(Math.PI * u) * Math.min(72, getBox(sg.toEl).h * 1.7);
+    return {
+      x: a.x + (b.x - a.x) * e,
+      y: a.y + (b.y - a.y) * e - lift,
+      rot: -6 - Math.sin(Math.PI * u) * 14,
+      op: 1,
+      ink: 0.15
+    };
+  }
+
+  const sparkles = [];
+  function spawnSparkles(px, py, intensity){
+    if(intensity < 0.3 || sparkles.length > 90) return;
+    const count = Math.random() < 0.65 ? 1 : 2;
+    for(let i=0; i<count; i++){
+      sparkles.push({
+        x: px + 40 + rand(-6, 6),
+        y: py + 40 + rand(-4, 4),
+        vx: rand(-0.45, 0.25),
+        vy: rand(0.15, 0.75),
+        size: rand(1.2, 3.4),
+        life: 1,
+        decay: rand(0.018, 0.035),
+        twinkle: rand(0, 6.28),
+        isStar: Math.random() < 0.45
+      });
+    }
+  }
+
+  function updateSparkles(){
+    const cw = spCanvas.offsetWidth, ch = spCanvas.offsetHeight;
+    spCtx.clearRect(0, 0, cw, ch);
+    if(!sparkles.length) return;
+
+    spCtx.globalCompositeOperation = 'lighter';
+    for(let i = sparkles.length - 1; i >= 0; i--){
+      const p = sparkles[i];
+      p.x += p.vx;
+      p.y += p.vy;
+      p.vx *= 0.98;
+      p.life -= p.decay;
+      p.twinkle += 0.25;
+
+      if(p.life <= 0){
+        sparkles.splice(i, 1);
+        continue;
+      }
+
+      const alpha = p.life * (0.55 + 0.45 * Math.sin(p.twinkle));
+      spCtx.fillStyle = `rgba(255, 236, 175, ${alpha.toFixed(2)})`;
+
+      if(p.isStar){
+        const r = p.size * 1.8;
+        spCtx.beginPath();
+        spCtx.moveTo(p.x - r, p.y);
+        spCtx.lineTo(p.x + r, p.y);
+        spCtx.moveTo(p.x, p.y - r);
+        spCtx.lineTo(p.x, p.y + r);
+        spCtx.strokeStyle = `rgba(255, 244, 205, ${alpha.toFixed(2)})`;
+        spCtx.lineWidth = 1;
+        spCtx.stroke();
+      }
+      spCtx.beginPath();
+      spCtx.arc(p.x, p.y, p.size * 0.55, 0, Math.PI * 2);
+      spCtx.fill();
+    }
+    spCtx.globalCompositeOperation = 'source-over';
+  }
+
+  const sm={x:0,y:0,rot:0,init:false}; let lastNow=0;
+  const TAU=.13;
+  function smooth(pen){
+    const now=performance.now();
+    if(!sm.init){ sm.x=pen.x; sm.y=pen.y; sm.rot=pen.rot; sm.init=true; lastNow=now; return pen; }
+    const dt=Math.min(.05,(now-lastNow)/1000); lastNow=now;
+    const k=1-Math.exp(-dt/TAU);
+    sm.x+=(pen.x-sm.x)*k; sm.y+=(pen.y-sm.y)*k; sm.rot+=(pen.rot-sm.rot)*k;
+    return {x:sm.x,y:sm.y,rot:sm.rot,op:pen.op,ink:pen.ink};
+  }
+
+  const GOLD=[236,200,124], IVORY=[236,227,208];
+  let low=0;
+  let NX=0, NY=0;
+
+  function render(t){
+    const pen=smooth(penAt(t));
+    quill.style.opacity=pen.op;
+    quill.style.transform=`translate3d(${pen.x-NX}px,${pen.y-NY}px,0) rotate(${pen.rot}deg)`;
+    glow.style.opacity=pen.op*pen.ink;
+    glow.style.transform=`translate3d(${pen.x}px,${pen.y}px,0)`;
+
+    if(pen.op > 0.4) spawnSparkles(pen.x, pen.y, pen.ink);
+    updateSparkles();
+
+    while(low < charSchedules.length && charSchedules[low].done) low++;
+    for(let i = low; i < charSchedules.length; i++){
+      const item = charSchedules[i];
+      const st = item.start + TAU * .5;
+      if(st > t) break;
+      if(item.done) continue;
+      const l = (t - st) / REVEAL;
+      const s = item.el;
+      if(l >= 1){
+        s.style.cssText = '';
+        s.classList.add('inked');
+        item.done = true;
+        continue;
+      }
+      const e = outCubic(l), inv = 1 - e;
+      const r = Math.round(GOLD[0] + (IVORY[0] - GOLD[0]) * e);
+      const g = Math.round(GOLD[1] + (IVORY[1] - GOLD[1]) * e);
+      const b = Math.round(GOLD[2] + (IVORY[2] - GOLD[2]) * e);
+      s.style.opacity = Math.min(1, e * 1.3);
+      s.style.transform = `translate3d(0,${inv * .25}em,0) scale(${1 + inv * .05})`;
+      s.style.color = `rgb(${r},${g},${b})`;
+    }
+  }
+
+  function nib(){
+    const w=quill.offsetWidth;
+    NX=w*(5/120);
+    NY=quill.offsetHeight*(157/160);
+    quill.style.transformOrigin=`${NX}px ${NY}px`;
+  }
+
+  if(!reduce){
+    nib(); measure();
+    (document.fonts?document.fonts.ready:Promise.resolve()).then(()=>{ measure(); ScrollTrigger.refresh(); });
+    ScrollTrigger.addEventListener('refresh',()=>{ nib(); measure(); });
+    const proxy={t:-INTRO};
+    ScrollTrigger.create({trigger:stage,start:'top 72%',once:true,onEnter:()=>{
+      measure(); played=true;
+      gsap.to(proxy,{t:total+OUTRO,duration:total+OUTRO+INTRO,ease:'none',onUpdate:()=>render(proxy.t),
+        onComplete:()=>{
+          allChars.forEach(s=>{s.style.cssText='';s.classList.add('inked')});
+          const fadeSparkles = setInterval(()=>{
+            updateSparkles();
+            if(!sparkles.length) clearInterval(fadeSparkles);
+          }, 30);
+          gsap.fromTo('.msg-sign',{opacity:0,y:16},{opacity:1,y:0,duration:1.5,ease:'expo.out'});
+        }});
+    }});
+  } else {
+    allChars.forEach(s=>s.classList.add('inked'));
+  }
+
+  /* =========================================================
+     5. Generic reveals, gallery parallax, and
+        ボタン押下 → 割符椿スタンプ押印 → 半券切り離し → フォーム遷移
+     ========================================================= */
+  if(!reduce){
+    gsap.utils.toArray('[data-reveal]').forEach(el=>{
+      gsap.fromTo(el,{opacity:0,y:24},{opacity:1,y:0,duration:1.4,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 86%'}});
+    });
+
+    gsap.utils.toArray('.work').forEach(w=>{
+      const sp=parseFloat(w.dataset.speed)||1;
+      const frame=w.querySelector('.frame'), img=w.querySelector('img'), plate=w.querySelector('.plate');
+      gsap.fromTo(w,{y:60*sp},{y:-60*sp,ease:'none',scrollTrigger:{trigger:w,start:'top bottom',end:'bottom top',scrub:.6}});
+      gsap.fromTo(img,{yPercent:-5},{yPercent:5,ease:'none',scrollTrigger:{trigger:w,start:'top bottom',end:'bottom top',scrub:true}});
+      const t=gsap.timeline({scrollTrigger:{trigger:w,start:'top 82%',onEnter:()=>w.classList.add('is-lit')}});
+      t.fromTo(frame,{opacity:0,scale:.97},{opacity:1,scale:1,duration:1.6,ease:'expo.out'})
+       .fromTo(plate,{opacity:0,y:12},{opacity:1,y:0,duration:1.0,ease:'power3.out'},'-=1.0');
+    });
+
+    // チケット全体登場
+    gsap.fromTo('.ticket-wrap',{opacity:0,y:60,rotate:-3},{opacity:1,y:0,rotate:0,duration:1.4,ease:'expo.out',
+      scrollTrigger:{trigger:'.ticket-wrap',start:'top 85%',once:true,onEnter:()=>window.fireworks(3)}});
+
+    // ボタン押下時の連続演出（割符スタンプ押印 → チケット千切れ → フォーム遷移）
+    const ticket = document.querySelector('.ticket');
+    const stub = ticket.querySelector('.t-stub');
+    const btn = document.getElementById('rsvp-btn');
+    const warifu = document.getElementById('warifu-seal');
+    const warifuLeft = warifu.querySelector('.warifu-left');
+    const warifuRight = warifu.querySelector('.warifu-right');
+    const stacked = window.matchMedia('(max-width:680px)');
+    let isSubmitting = false;
+
+    btn.addEventListener('click', function(e){
+      e.preventDefault();
+      if(isSubmitting) return;
+      isSubmitting = true;
+
+      const targetUrl = btn.href;
+      const isMobile = stacked.matches;
+      window.fireworks(3);
+
+      // 半券と割符の片割れが完全に一体となって動くよう回転軸を合わせる
+      const stubOrigin = isMobile ? '50% 0%' : '0% 0%';
+      const stampOrigin = isMobile ? '50% 50%' : '50% 0%';
+      gsap.set(stub, { transformOrigin: stubOrigin });
+      gsap.set(warifuRight, { transformOrigin: stampOrigin });
+
+      const tearTween = isMobile
+        ? { x: 8, y: 54, rotate: 6, duration: 0.85, ease: 'expo.out' }
+        : { x: 34, y: 24, rotate: 8, duration: 0.85, ease: 'expo.out' };
+
+      const tl = gsap.timeline({
+        onComplete: () => {
+          window.location.href = targetUrl;
+        }
+      });
+
+      // Step 1: 本券と半券の境界（ミシン目中央）に椿スタンプが押される
+      tl.fromTo(warifu,
+        { opacity: 0, scale: 2.2, rotate: -18 },
+        { opacity: 1, scale: 1.0, rotate: 0, duration: 0.42, ease: 'power3.out' }
+      )
+      .to('.ticket', { scale: 0.985, duration: 0.08, yoyo: true, repeat: 1 }, '-=0.05')
+      .to({}, { duration: 0.22 })
+      // Step 2: ミシン目がちぎれ、半券と割符の片割れが同じ方向へ一緒に切り離される
+      .add(() => ticket.classList.add('is-torn'))
+      .to(warifuRight, tearTween, 'tear')
+      .to(stub, tearTween, 'tear')
+      // Step 3: 切り離された状態を見せる短い余韻のあとフォームへ遷移
+      .to({}, { duration: 0.45 });
+    });
+  } else {
+    document.querySelectorAll('.work').forEach(w=>w.classList.add('is-lit'));
+  }
+})();
+</script>
+</body>
+</html>
