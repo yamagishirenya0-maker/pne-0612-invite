@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>R.S.V.P. — Renya &amp; Mari | 2027.06.12</title>
+<meta name="theme-color" content="#07090f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --night:#0a1226;
+    --charcoal:#111216;
+    --brass:#b8995a;
+    --brass-hi:#e6cf98;
+    --brass-lo:#6e5a32;
+    --ivory:#ece3d0;
+    --wine:#5b1a2c;
+    --serif-en:'Cormorant Garamond', 'Times New Roman', serif;
+    --serif-jp:'Shippori Mincho', 'Hiragino Mincho ProN', serif;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{background:#07090f;color:var(--ivory);-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{
+    margin:0;
+    min-height:100svh;
+    font-family:var(--serif-jp);
+    font-size:16px;
+    line-height:1.7;
+    background:
+      radial-gradient(ellipse 80% 50% at 50% 0%, rgba(18,36,78,.65), transparent 70%),
+      radial-gradient(ellipse 60% 45% at 85% 90%, rgba(91,26,44,.28), transparent 65%),
+      #07090f;
+    -webkit-font-smoothing:antialiased;
+    display:flex;
+    flex-direction:column;
+  }
+  a{color:inherit}
+
+  /* ---------- top bar ---------- */
+  .topbar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:18px clamp(18px,4vw,48px);
+    font-family:var(--serif-en);
+    letter-spacing:.28em;
+    font-size:12px;
+    text-transform:uppercase;
+    color:rgba(236,227,208,.75);
+  }
+  .topbar a{
+    text-decoration:none;
+    border-bottom:1px solid rgba(184,153,90,.45);
+    padding-bottom:2px;
+    transition:color .3s, border-color .3s;
+  }
+  .topbar a:hover{color:var(--brass-hi);border-color:var(--brass-hi)}
+
+  /* ---------- main container ---------- */
+  main{
+    flex:1;
+    width:100%;
+    max-width:700px;
+    margin:0 auto;
+    padding:clamp(24px,6vh,56px) clamp(18px,5vw,32px) clamp(72px,10vh,110px);
+  }
+  .kicker{
+    margin:0 0 10px;
+    text-align:center;
+    font-family:var(--serif-en);
+    font-size:12px;
+    letter-spacing:.42em;
+    text-transform:uppercase;
+    color:var(--brass);
+  }
+  h1{
+    margin:0 0 12px;
+    text-align:center;
+    font-family:var(--serif-en);
+    font-weight:300;
+    font-style:italic;
+    font-size:clamp(2.4rem,7vw,3.6rem);
+    line-height:1.1;
+    color:var(--ivory);
+  }
+  .lead{
+    margin:0 auto 40px;
+    text-align:center;
+    font-size:14px;
+    line-height:1.95;
+    letter-spacing:.08em;
+    color:rgba(236,227,208,.78);
+  }
+  .lead strong{color:var(--brass-hi);font-weight:500}
+
+  /* ---------- brass frame card ---------- */
+  .frame{
+    position:relative;
+    padding:6px;
+    background:linear-gradient(135deg,var(--brass-lo) 0%,var(--brass-hi) 22%,#8a7140 46%,var(--brass-hi) 68%,var(--brass-lo) 100%);
+    box-shadow:0 28px 64px -16px rgba(0,0,0,.85), 0 0 0 1px rgba(0,0,0,.6);
+  }
+  .mat{
+    background:linear-gradient(180deg, rgba(12,16,28,.96), rgba(9,11,18,.98));
+    padding:clamp(28px,5vw,48px) clamp(20px,5vw,42px);
+    box-shadow:inset 0 0 0 1px rgba(184,153,90,.28);
+  }
+
+  /* ---------- form fields ---------- */
+  .field{margin-bottom:28px}
+  .field-label{
+    display:flex;
+    align-items:baseline;
+    gap:10px;
+    margin-bottom:10px;
+    font-size:15px;
+    letter-spacing:.1em;
+    color:var(--ivory);
+  }
+  .field-label .en{
+    font-family:var(--serif-en);
+    font-size:12px;
+    letter-spacing:.26em;
+    text-transform:uppercase;
+    color:var(--brass);
+  }
+  .req{
+    margin-left:auto;
+    font-family:var(--serif-en);
+    font-size:11px;
+    letter-spacing:.2em;
+    color:var(--brass-hi);
+    border:1px solid rgba(230,207,152,.45);
+    padding:1px 7px;
+  }
+  .opt{
+    margin-left:auto;
+    font-size:11px;
+    letter-spacing:.14em;
+    color:rgba(236,227,208,.45);
+  }
+
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  textarea{
+    width:100%;
+    padding:13px 15px;
+    font-family:var(--serif-jp);
+    font-size:15px;
+    letter-spacing:.06em;
+    color:var(--ivory);
+    background:rgba(255,255,255,.035);
+    border:1px solid rgba(184,153,90,.35);
+    border-radius:0;
+    outline:none;
+    transition:border-color .3s, background .3s, box-shadow .3s;
+  }
+  input::placeholder, textarea::placeholder{color:rgba(236,227,208,.32)}
+  input:focus, textarea:focus{
+    border-color:var(--brass-hi);
+    background:rgba(230,207,152,.05);
+    box-shadow:0 0 0 1px rgba(230,207,152,.25);
+  }
+  textarea{min-height:108px;resize:vertical;line-height:1.7}
+
+  /* ---------- attendance radio cards ---------- */
+  .radio-group{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:14px;
+  }
+  .radio-card{position:relative;cursor:pointer}
+  .radio-card input{position:absolute;opacity:0;pointer-events:none}
+  .radio-box{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:4px;
+    padding:18px 12px;
+    border:1px solid rgba(184,153,90,.38);
+    background:rgba(255,255,255,.025);
+    text-align:center;
+    transition:all .3s ease;
+  }
+  .radio-box .jp{font-size:16px;letter-spacing:.2em;color:var(--ivory)}
+  .radio-box .sub{font-family:var(--serif-en);font-style:italic;font-size:13px;letter-spacing:.14em;color:rgba(236,227,208,.55)}
+  .radio-card input:checked + .radio-box{
+    border-color:var(--brass-hi);
+    background:linear-gradient(135deg, rgba(184,153,90,.22), rgba(91,26,44,.22));
+    box-shadow:inset 0 0 0 1px rgba(230,207,152,.4);
+  }
+  .radio-card input:checked + .radio-box .jp{color:var(--brass-hi)}
+
+  /* ---------- submit button ---------- */
+  .submit-wrap{margin-top:38px;text-align:center}
+  .submit-btn{
+    position:relative;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    gap:14px;
+    width:100%;
+    max-width:340px;
+    padding:16px 32px;
+    cursor:pointer;
+    font-family:var(--serif-jp);
+    font-size:15px;
+    letter-spacing:.26em;
+    color:var(--charcoal);
+    background:linear-gradient(120deg,#a88a4f,var(--brass-hi),#b8995a);
+    border:1px solid var(--brass-hi);
+    box-shadow:0 12px 28px -10px rgba(0,0,0,.85);
+    transition:transform .25s ease, filter .3s ease, opacity .3s ease;
+  }
+  .submit-btn:hover{filter:brightness(1.06);transform:translateY(-1px)}
+  .submit-btn:disabled{opacity:.6;cursor:not-allowed;transform:none}
+  .privacy-note{
+    margin:16px 0 0;
+    font-size:12px;
+    letter-spacing:.05em;
+    color:rgba(236,227,208,.48);
+  }
+
+  /* ---------- thank you screen ---------- */
+  .thanks{
+    display:none;
+    text-align:center;
+    padding:28px 10px;
+  }
+  .thanks.is-show{display:block;animation:fadeUp .8s ease both}
+  .thanks .en-ttl{
+    margin:0 0 12px;
+    font-family:var(--serif-en);
+    font-style:italic;
+    font-weight:300;
+    font-size:clamp(2.2rem,6vw,3rem);
+    color:var(--brass-hi);
+  }
+  .thanks p{
+    margin:0 0 28px;
+    font-size:15px;
+    line-height:2;
+    letter-spacing:.08em;
+    color:rgba(236,227,208,.86);
+  }
+  .back-btn{
+    display:inline-block;
+    padding:12px 28px;
+    text-decoration:none;
+    font-family:var(--serif-en);
+    font-size:13px;
+    letter-spacing:.3em;
+    text-transform:uppercase;
+    color:var(--brass-hi);
+    border:1px solid rgba(230,207,152,.5);
+    transition:background .3s, color .3s;
+  }
+  .back-btn:hover{background:rgba(230,207,152,.12)}
+  @keyframes fadeUp{
+    from{opacity:0;transform:translateY(14px)}
+    to{opacity:1;transform:translateY(0)}
+  }
+
+  footer{
+    padding:0 20px 36px;
+    text-align:center;
+    font-family:var(--serif-en);
+    font-size:11px;
+    letter-spacing:.34em;
+    text-transform:uppercase;
+    color:rgba(236,227,208,.42);
+  }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <span>P.N.E. No.0612</span>
+    <a href="./index.html">&larr; Invitation</a>
+  </header>
+
+  <main>
+    <p class="kicker">Admission Reply</p>
+    <h1>R.S.V.P.</h1>
+    <p class="lead">
+      お手数ではございますが、<strong>2027年5月12日（水）</strong>までに<br>
+      下記フォームよりご出欠をお知らせください。
+    </p>
+
+    <div class="frame">
+      <div class="mat">
+        <!-- 送信先を隠して画面遷移させないための非表示iframe -->
+        <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;" title="送信処理用"></iframe>
+
+        <!-- ★ここをご自身のGoogleフォーム送信URLに書き換え -->
+        <form
+          id="rsvp-form"
+          action="https://docs.google.com/forms/d/e/【あなたのフォームID】/formResponse"
+          method="POST"
+          target="hidden_iframe"
+        >
+          <!-- 1. ご出欠 -->
+          <div class="field">
+            <div class="field-label">
+              ご出欠 <span class="en">Attendance</span>
+              <span class="req">Required</span>
+            </div>
+            <div class="radio-group">
+              <label class="radio-card">
+                <!-- ★entry.xxxxxx を書き換え / valueはGoogleフォームの選択肢の文言と完全一致 -->
+                <input type="radio" name="entry.111111111" value="ご出席" required checked>
+                <span class="radio-box">
+                  <span class="jp">ご出席</span>
+                  <span class="sub">Joyfully Accepts</span>
+                </span>
+              </label>
+              <label class="radio-card">
+                <input type="radio" name="entry.111111111" value="ご欠席" required>
+                <span class="radio-box">
+                  <span class="jp">ご欠席</span>
+                  <span class="sub">Regretfully Declines</span>
+                </span>
+              </label>
+            </div>
+          </div>
+
+          <!-- 2. お名前 -->
+          <div class="field">
+            <label class="field-label" for="f-name">
+              お名前 <span class="en">Name</span>
+              <span class="req">Required</span>
+            </label>
+            <input id="f-name" type="text" name="entry.222222222" placeholder="例：山田 太郎" required autocomplete="name">
+          </div>
+
+          <!-- 3. ふりがな -->
+          <div class="field">
+            <label class="field-label" for="f-kana">
+              ふりがな <span class="en">Kana</span>
+              <span class="req">Required</span>
+            </label>
+            <input id="f-kana" type="text" name="entry.333333333" placeholder="例：やまだ たろう" required>
+          </div>
+
+          <!-- 4. メールアドレス -->
+          <div class="field">
+            <label class="field-label" for="f-email">
+              メールアドレス <span class="en">Email</span>
+              <span class="req">Required</span>
+            </label>
+            <input id="f-email" type="email" name="entry.444444444" placeholder="example@mail.com" required autocomplete="email">
+          </div>
+
+          <!-- 5. お電話番号 -->
+          <div class="field">
+            <label class="field-label" for="f-tel">
+              お電話番号 <span class="en">Phone</span>
+              <span class="opt">任意</span>
+            </label>
+            <input id="f-tel" type="tel" name="entry.555555555" placeholder="090-1234-5678" autocomplete="tel">
+          </div>
+
+          <!-- 6. アレルギー・苦手なお食事 -->
+          <div class="field">
+            <label class="field-label" for="f-allergy">
+              アレルギー・苦手食材 <span class="en">Allergies</span>
+              <span class="opt">任意</span>
+            </label>
+            <textarea id="f-allergy" name="entry.666666666" placeholder="特になければ空欄のままで問題ございません"></textarea>
+          </div>
+
+          <!-- 7. メッセージ -->
+          <div class="field">
+            <label class="field-label" for="f-msg">
+              メッセージ <span class="en">Message</span>
+              <span class="opt">任意</span>
+            </label>
+            <textarea id="f-msg" name="entry.777777777" placeholder="ふたりへのメッセージがございましたらぜひお書きください"></textarea>
+          </div>
+
+          <div class="submit-wrap">
+            <button type="submit" class="submit-btn" id="submit-btn">送信する</button>
+            <p class="privacy-note">ご入力いただいた情報はSSL暗号化通信でGoogleフォームへ安全に送信・管理されます。</p>
+          </div>
+        </form>
+
+        <!-- 送信完了画面 -->
+        <div class="thanks" id="thanks-view">
+          <p class="en-ttl">Thank You</p>
+          <p>
+            ご回答いただき誠にありがとうございます。<br>
+            当日、皆様にお目にかかれますことを<br>
+            心より楽しみにしております。
+          </p>
+          <a class="back-btn" href="./index.html">招待状へ戻る</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>Curated by Renya &amp; Mari &mdash; 2027</footer>
+
+  <script>
+    (function(){
+      let submitted = false;
+      const form = document.getElementById('rsvp-form');
+      const btn = document.getElementById('submit-btn');
+      const iframe = document.getElementById('hidden_iframe');
+      const thanks = document.getElementById('thanks-view');
+
+      form.addEventListener('submit', function(){
+        submitted = true;
+        btn.disabled = true;
+        btn.textContent = '送信中…';
+      });
+
+      iframe.addEventListener('load', function(){
+        if(!submitted) return;
+        form.style.display = 'none';
+        thanks.classList.add('is-show');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    })();
+  </script>
+</body>
+</html>
