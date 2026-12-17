@@ -275,6 +275,24 @@
     text-transform:uppercase;
     color:rgba(236,227,208,.42);
   }
+  /* ---------- companion toggle ---------- */
+  .companion-panel{
+    display:none;
+    margin-top:16px;
+    padding:20px 18px 4px;
+    border-left:2px solid rgba(230,207,152,.55);
+    background:rgba(255,255,255,.02);
+  }
+  .companion-panel.is-open{
+    display:block;
+    animation:fadeUp .35s ease both;
+  }
+  .helper-text{
+    margin:-4px 0 10px;
+    font-size:12px;
+    line-height:1.7;
+    color:rgba(236,227,208,.58);
+  }
 </style>
 </head>
 <body>
@@ -373,6 +391,43 @@
             <textarea id="f-allergy" name="entry.666666666" placeholder="特になければ空欄のままで問題ございません"></textarea>
           </div>
 
+          <!-- 6.5 同席者（ご家族・お子様など） -->
+          <div class="field" id="companion-field">
+            <div class="field-label">
+              ご同席者様 <span class="en">Accompanying Guests</span>
+              <span class="opt">任意</span>
+            </div>
+            <div class="radio-group">
+              <label class="radio-card">
+                <input type="radio" name="companion_toggle" value="no" checked>
+                <span class="radio-box">
+                  <span class="jp">なし</span>
+                  <span class="sub">Attending Alone</span>
+                </span>
+              </label>
+              <label class="radio-card">
+                <input type="radio" name="companion_toggle" value="yes">
+                <span class="radio-box">
+                  <span class="jp">あり（ご家族等）</span>
+                  <span class="sub">With Guests</span>
+                </span>
+              </label>
+            </div>
+
+            <div class="companion-panel" id="companion-panel">
+              <div class="field">
+                <label class="field-label" for="f-companion">
+                  同席者様のお名前・詳細 <span class="en">Guest Details</span>
+                </label>
+                <p class="helper-text">
+                  お名前（ふりがな）・続柄・アレルギー、お子様がいらっしゃる場合はご年齢とお食事のご希望（お子様ランチ・離乳食持ち込み・ベビーチェア等）をご記入ください。
+                </p>
+                <!-- ★entry.888888888 をGoogleフォームで追加した項目のIDに書き換え -->
+                <textarea id="f-companion" name="entry.888888888" placeholder="例：&#10;・山田 花子（やまだ はなこ） 妻／アレルギーなし&#10;・山田 陽太（やまだ ようた） 3歳／お子様プレート希望・ベビーチェア希望"></textarea>
+              </div>
+            </div>
+          </div>
+
           <!-- 7. メッセージ -->
           <div class="field">
             <label class="field-label" for="f-msg">
@@ -425,6 +480,28 @@
         window.scrollTo({ top: 0, behavior: 'smooth' });
       });
     })();
+    // 同席者入力欄の開閉制御
+      const attendRadios = document.querySelectorAll('input[name="entry.111111111"]');
+      const compRadios = document.querySelectorAll('input[name="companion_toggle"]');
+      const compField = document.getElementById('companion-field');
+      const compPanel = document.getElementById('companion-panel');
+      const compInput = document.getElementById('f-companion');
+
+      function updateCompanionUI(){
+        const attendVal = document.querySelector('input[name="entry.111111111"]:checked')?.value;
+        const compVal = document.querySelector('input[name="companion_toggle"]:checked')?.value;
+        if(attendVal === 'ご欠席'){
+          compField.style.display = 'none';
+          compInput.value = '';
+        } else {
+          compField.style.display = 'block';
+          compPanel.classList.toggle('is-open', compVal === 'yes');
+          if(compVal !== 'yes') compInput.value = '';
+        }
+      }
+      attendRadios.forEach(r => r.addEventListener('change', updateCompanionUI));
+      compRadios.forEach(r => r.addEventListener('change', updateCompanionUI));
+      updateCompanionUI();
   </script>
 </body>
 </html>
